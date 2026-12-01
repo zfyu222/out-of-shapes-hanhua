@@ -66,6 +66,7 @@
 
 - 《失形》简体中文汉化 1.0 面向 Windows 64 位 Steam Build 5116474，继续使用原版启动入口。[GitHub Releases](https://github.com/zfyu222/out-of-shapes-hanhua/releases/)
 - `失形_子非鱼汉化1.0.zip` 用玩家本机的原版资源重建中文资源。UnityFS 在解压后的数据流上应用 VCDIFF，再用 LZ4 1.9.4 重新封装。字体资源直接应用文件差分。两份文件重建后均核对完整 SHA-256。首次安装估算需要约 15 GB 临时空间。
+- 已在隔离的 Windows 路径回放首次安装、重复安装、模拟升级、卸载恢复和损坏载荷保护。GitHub 附件使用英文文件名，页面显示中文补丁名。[v1.0 发布页](https://github.com/zfyu222/out-of-shapes-hanhua/releases/tag/v1.0)
 - [汉化封面](Dispatch/Artwork/title.png) · [素材来源](Dispatch/Artwork/source.md)
 
 ## 开发与校验
@@ -82,3 +83,4 @@
 ## 版本记录
 - 2026-11-28 - 初始化汉化项目工作区（start-translate skill）
 - 2026-11-28 - 完成文本及首轮图像回填，已同步简体中文测试版至本机 Steam 安装目录。
+- 2026-12-01 - 首发简体中文汉化 1.0。
