@@ -1,0 +1,82 @@
+{
+  "workflow": "custom",
+  "backend": "api",
+  "record_constraints": {},
+  "escalation_backend": "api",
+  "source_language": "English",
+  "target_language": "Simplified Chinese",
+  "style": "对白自然口语化，保留机器人职场讽刺、冷幽默和官腔的反差。角色形状称呼译名须统一，编号原样保留。界面标签短而清楚；属性检定提示和方括号内的可读动作/结果译为中文，保持原有方括号与数值。保留按键、姓名署名、用户名、第三方素材名、代码和变量。中文量词、语气和文字双关以场景为准。游戏名暂按原名处理。",
+  "game_background": "## 游戏信息\n- 原名：Out of Shapes\n- 中文名：暂未定名。\n- 开发商及发行商：One Percent Games LLC\n- 发行平台：Steam（App ID 1308240），2020 年 5 月 19 日发行。本机 Build ID 为 5116474。\n- 引擎：Unity 2019.2.21f1，Mono。版本取自本机 `data.unity3d` 的 UnityFS 文件头。\n- 原语言：英语（界面、语音、字幕）。[Steam 商店](https://store.steampowered.com/app/1308240/Out_of_Shapes/)\n\n## 游戏简介\n\n在一座由机器人经营的工厂里，玩家要从小事做起、逐步晋升，帮工厂将神秘的「产品」交到大众手上。对白是这款第一人称角色扮演游戏的核心，属性检定和对话选择会影响进程，游戏有多条结局。[Steam 商店](https://store.steampowered.com/app/1308240/Out_of_Shapes/)\n\n## 汉化目标\n- 范围：对白、选项、菜单、教程和可读图片文字。\n- 目标语言：简体中文\n- 图片文字翻译：启用",
+  "quality_version": 2,
+  "pilot_records": 150,
+  "pilot_ordinals": [],
+  "pilot_batch_count": null,
+  "pilot_call_limit": null,
+  "batch_records": null,
+  "batch_chars": 12000,
+  "context_records": 0,
+  "task_input_chars": 48000,
+  "review_batch_records": 80,
+  "extract_batch_records": null,
+  "glossary_review_batch_records": 12,
+  "batch_tokens": 1024,
+  "extract_batch_tokens": 10000,
+  "glossary_review_batch_tokens": 10000,
+  "review_batch_tokens": 1024,
+  "task_input_tokens": 65536,
+  "review_output_tokens": 32768,
+  "standard_repair_round_limit": 3,
+  "standard_no_progress_limit": 2,
+  "review_output_reserve_percent": 20,
+  "review_estimate": {
+    "ascii_chars_per_token": 3,
+    "full_base_tokens": 420,
+    "non_ascii_tokens_per_char": 2,
+    "pilot_base_tokens": 120,
+    "translation_multiplier": 3
+  },
+  "draft_scan_workers": 1,
+  "layout_normalization": "exact_v1",
+  "case_sensitive": false,
+  "whole_word": true,
+  "protect_named_curly": null,
+  "polish": true,
+  "max_attempts": 3,
+  "body_repair_round_limit": 6,
+  "lease_seconds": 3600,
+  "exclusions": [
+    {
+      "info": "Pixel Crushers 运行时变量",
+      "regex": "\\[var=[A-Za-z0-9_]+\\]"
+    },
+    {
+      "info": "键鼠输入提示",
+      "regex": "\\[(?:E|Q|J|LMB|RMB|WASD|SHIFT|SPACEBAR|TAB|ESC|F[0-9]+)\\]"
+    },
+    {
+      "info": "机器人编号",
+      "regex": "\\b[A-Z](?:-|_)[A-Z]?[0-9]{4}\\b"
+    }
+  ],
+  "stage_backends": {},
+  "placeholder_family_overrides": {
+    "square_bracket": "\\[(?:var=[?A-Za-z0-9_]+|E|Q|J|LMB|RMB|WASD|SHIFT|SPACEBAR|TAB|ESC|F[0-9]+)\\]"
+  },
+  "api": {
+    "api_format": "OpenAI",
+    "api_key_env": "SHH_TRANSLATION_API_KEY",
+    "api_url": "",
+    "concurrency": 50,
+    "extra_body": {},
+    "max_completion_tokens": 16384,
+    "max_requests": 10000,
+    "model_name": "",
+    "request_timeout": 120,
+    "requests_per_minute": 0,
+    "stream": false,
+    "target_platform": "custom_platform_shh",
+    "temperature": 1,
+    "think_switch": false,
+    "tls_switch": false
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "status": "passed",
+  "source_sha256": "acf8997b06bf303bb3c43b67be2b1c176e802af72981421385d7695b2b3feb12",
+  "translation_sha256": "85ab95359473d8a320472bf5f5cfd0816ca1a7cccea9c7f069c66bd0d3ed3b6b",
+  "records": 29,
+  "semantic_review": "full",
+  "polish": true,
+  "revision": 2,
+  "glossary": {
+    "hash": "ce8bd99ac1c18d8f23bce00080c8846f74a0463d96048b97da561e2e61bdcfbd",
+    "path": "glossary\\r2\\freeze_c36f0d4e\\built\\glossary_reviewed.json",
+    "revision": 2
+  },
+  "ainiee": {
+    "actual_commit": "c50570c1dee7df7bd51316a253f0b42d10a8ca4c",
+    "expected_commit": "c50570c1dee7df7bd51316a253f0b42d10a8ca4c",
+    "license": "AGPL-3.0; Tools/AINiee/LICENSE",
+    "modules": {
+      "Domain/PromptBuilder/GlossaryHelper.py": "6b3072989b77c84787774439c79aaea7d4727fcda104667d8833b53bb490446f",
+      "Domain/TextProcessor/TextProcessor.py": "805f49f68302fab2c5832aad8c7597fb4c3382cea131618765248f30a5963eed",
+      "Infrastructure/LLMRequester/LLMClientFactory.py": "70d43af749640604813887241604edf0472a75afbbf106fb5e69cfd3753a1a4b",
+      "Infrastructure/LLMRequester/OpenaiRequester.py": "b2b1f5e6fd3a31727b2e1d2597e1bcca3e5e4db2cfec550ff6cfcd6a6cff3f79"
+    }
+  },
+  "path": "TranslateFiles/image-text/out-of-shapes_images_text_translated.csv",
+  "quality_review": {
+    "report_hash": "b9b53b64d5d25766c2c7893b8771261745e650722758e741df8646003733d4cf",
+    "reviewer": "workflow:no-disputes"
+  },
+  "in_game_check": "pending_repack",
+  "mixed_language_audit": {
+    "path": "TranslateFiles/image-text/TranslateFiles/reports/mixed_language_audit.json",
+    "candidate_records": 4,
+    "status": "candidates_only"
+  }
+}

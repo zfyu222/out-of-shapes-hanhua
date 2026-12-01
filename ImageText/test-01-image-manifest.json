@@ -1,0 +1,2404 @@
+{
+  "schema": 1,
+  "stage": "final",
+  "mode": "texture",
+  "look": "matched",
+  "status": "ready_for_engine_adapter",
+  "installed": false,
+  "files": [
+    {
+      "image_id": "059be06fa135553c796caf8c4bdb9ca651032e8c9441cca7d4acf6dc31a02cc3",
+      "path": "images/059be06fa135553c796caf8c4bdb9ca651032e8c9441cca7d4acf6dc31a02cc3.png",
+      "sha256": "52c595f349741f2738517fd8b9f619d6ddb0f5095a7046ed5e5254fc1c016d65",
+      "visual_evidence": {
+        "snapshot_hash": "6bda51f107e183a0f0861df53ea2c92e0a5096de75e62d46870275a672972d12",
+        "qa": "Work/image-final-qa-v2",
+        "decision": {
+          "decision": "pass",
+          "issues": [],
+          "reason": "警告和易燃两处黑字清楚；火焰、铆钉与原色边框完整。"
+        }
+      }
+    },
+    {
+      "image_id": "0668e3d1f7174f6a38f67710ec2f2ee8bc446dfa37c5cb1e20609dd85aeaae27",
+      "path": "images/0668e3d1f7174f6a38f67710ec2f2ee8bc446dfa37c5cb1e20609dd85aeaae27.png",
+      "sha256": "0fb83d7d4e9d0fb3326f49a8c5343fc79559d2d4589dc6c2e9cb78f57d6e03cc",
+      "visual_evidence": {
+        "snapshot_hash": "6bda51f107e183a0f0861df53ea2c92e0a5096de75e62d46870275a672972d12",
+        "qa": "Work/image-final-qa-v2",
+        "decision": {
+          "decision": "pass",
+          "issues": [],
+          "reason": "透明画面内对战两字白色清晰，没有多余底色与旧字。"
+        }
+      }
+    },
+    {
+      "image_id": "25d26f90bd14ffe9cb93b59dbcbffce6dfed11e4b5800fc9e0e3763bcab90a32",
+      "path": "images/25d26f90bd14ffe9cb93b59dbcbffce6dfed11e4b5800fc9e0e3763bcab90a32.png",
+      "sha256": "4304f9b4b4be9b61e77f2359f01ff05f9bb5e808ea98acb02d7636d5a0ceeee0",
+      "visual_evidence": {
+        "snapshot_hash": "6bda51f107e183a0f0861df53ea2c92e0a5096de75e62d46870275a672972d12",
+        "qa": "Work/image-final-qa-v2",
+        "decision": {
+          "decision": "pass",
+          "issues": [],
+          "reason": "警告和高压危险居中，黑色图标完好，无字形重影。"
+        }
+      }
+    },
+    {
+      "image_id": "53038a2da1cd024a23319994936e40d3e449d511f511d9881ec6455df34f4ce7",
+      "path": "images/53038a2da1cd024a23319994936e40d3e449d511f511d9881ec6455df34f4ce7.png",
+      "sha256": "b62aef2b304fa16fcb25643442407141e5e4a0b8a88556afa5ba6d71d9bdbf6b",
+      "visual_evidence": {
+        "snapshot_hash": "6bda51f107e183a0f0861df53ea2c92e0a5096de75e62d46870275a672972d12",
+        "qa": "Work/image-final-qa-v2",
+        "decision": {
+          "decision": "pass",
+          "issues": [],
+          "reason": "新警告和落差提示均清楚，未覆盖警示图案。"
+        }
+      }
+    },
+    {
+      "image_id": "87e3dbb54ad065a136073c7fb10b317fbf9a831e5e546937c7d2dd9976404f04",
+      "path": "images/87e3dbb54ad065a136073c7fb10b317fbf9a831e5e546937c7d2dd9976404f04.png",
+      "sha256": "2d98c3b0dcde3d04e8999a3bdef80809c35f6bb8deaceb381b4a7ddf4bdf80ea",
+      "visual_evidence": {
+        "snapshot_hash": "6bda51f107e183a0f0861df53ea2c92e0a5096de75e62d46870275a672972d12",
+        "qa": "Work/image-final-qa-v2",
+        "decision": {
+          "decision": "pass",
+          "issues": [],
+          "reason": "四行中文用同色粗体，宽度和高度均留边，摄像头图案完好。"
+        }
+      }
+    },
+    {
+      "image_id": "2afdd25ff45e94d2b75f2fde019b223b3b0a9a7544b7513c7b794409c9189665",
+      "path": "images/2afdd25ff45e94d2b75f2fde019b223b3b0a9a7544b7513c7b794409c9189665.png",
+      "sha256": "0ba2b49edc4a6996d7f6140fcac561bda188eda336d471fda79703a3f25d7d45",
+      "visual_evidence": {
+        "snapshot_hash": "626ee661b8ec2f4553a09c6ebffe80964005fe333a194fef9be143cf5ae6f972",
+        "qa": "Work/image-final-qa-v3",
+        "decision": {
+          "decision": "pass",
+          "issues": [],
+          "reason": "标题和正文清晰，中文避开青色线条，段落未跨出面板。"
+        }
+      }
+    },
+    {
+      "image_id": "8f7104a867c0ef96106faed8a8eb43a4c0f0be5388d61b06a9751f4bb641fc67",
+      "path": "images/8f7104a867c0ef96106faed8a8eb43a4c0f0be5388d61b06a9751f4bb641fc67.png",
+      "sha256": "b54da26766076beb12e5813e731e28e9fafa7691e5415b1cff6e420fc00f9771",
+      "visual_evidence": {
+        "snapshot_hash": "626ee661b8ec2f4553a09c6ebffe80964005fe333a194fef9be143cf5ae6f972",
+        "qa": "Work/image-final-qa-v3",
+        "decision": {
+          "decision": "pass",
+          "issues": [],
+          "reason": "实验室名称与四行装备说明对齐，白色标题和原手绘图标保持高对比。"
+        }
+      }
+    },
+    {
+      "image_id": "9ce370cd495711311adca41289dac1150c34131259f3de8629894b4f1a99be7e",
+      "path": "images/9ce370cd495711311adca41289dac1150c34131259f3de8629894b4f1a99be7e.png",
+      "sha256": "31102147edce27188f6dc8f1b12c18c84b742384300d6eb080935ff28c86caec",
+      "visual_evidence": {
+        "snapshot_hash": "626ee661b8ec2f4553a09c6ebffe80964005fe333a194fef9be143cf5ae6f972",
+        "qa": "Work/image-final-qa-v3",
+        "decision": {
+          "decision": "pass",
+          "issues": [],
+          "reason": "两处功能标签清楚，未挡住其他读数和框线。"
+        }
+      }
+    },
+    {
+      "image_id": "ad94701bccae002669aacdebaadfa6ed94c180f612c72d32c39fb7cc12a7b3df",
+      "path": "images/ad94701bccae002669aacdebaadfa6ed94c180f612c72d32c39fb7cc12a7b3df.png",
+      "sha256": "de59f31cd858637ce4517ae31b8ac947311c9710130f8c7af9cd9f7c25ce1ada",
+      "visual_evidence": {
+        "snapshot_hash": "626ee661b8ec2f4553a09c6ebffe80964005fe333a194fef9be143cf5ae6f972",
+        "qa": "Work/image-final-qa-v3",
+        "decision": {
+          "decision": "pass",
+          "issues": [],
+          "reason": "浅青和米白中文延用原海报配色，烟雾、闪电和底部品牌仍清楚。"
+        }
+      }
+    },
+    {
+      "image_id": "edc80ec54a0eb157a47a2a7d658dc2c7d6be4c3ea8d3e9ab1f83cb8b779926ce",
+      "path": "images/edc80ec54a0eb157a47a2a7d658dc2c7d6be4c3ea8d3e9ab1f83cb8b779926ce.png",
+      "sha256": "f2d853c7c738462d4275a2aba3c75359aaa4d0a6fdf7661f057b60f502aa5ed9",
+      "visual_evidence": {
+        "snapshot_hash": "626ee661b8ec2f4553a09c6ebffe80964005fe333a194fef9be143cf5ae6f972",
+        "qa": "Work/image-final-qa-v3",
+        "decision": {
+          "decision": "pass",
+          "issues": [],
+          "reason": "广告语分段可读，中文没有碰到机器人和橙色闪电，小型易燃标志仍保有边框和图标。"
+        }
+      }
+    }
+  ],
+  "entries": [
+    {
+      "image_id": "059be06fa135553c796caf8c4bdb9ca651032e8c9441cca7d4acf6dc31a02cc3",
+      "box": [
+        36.096,
+        26.624,
+        221.696,
+        60.416
+      ],
+      "text": "警告",
+      "csv_row": 22,
+      "sources": [
+        {
+          "path": "sharedassets3.assets__43__tex_sign_warning_flammable.png",
+          "file_sha256": "a3e5dfafc0ba1d61626813f3261964df29dc97772165b522ae70450fbd972090",
+          "image_id": "059be06fa135553c796caf8c4bdb9ca651032e8c9441cca7d4acf6dc31a02cc3",
+          "width": 256,
+          "height": 256,
+          "provenance": {
+            "file": "sharedassets3.assets",
+            "id": 43,
+            "type": "Texture2D",
+            "name": "tex_sign_warning_flammable",
+            "image": "sharedassets3.assets__43__tex_sign_warning_flammable.png",
+            "size": [
+              256,
+              256
+            ]
+          }
+        }
+      ],
+      "mask_rgba": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "text_rgba": [
+        0,
+        0,
+        0,
+        255
+      ],
+      "rendering": {
+        "look": "matched",
+        "font": "NotoSansSC-variable.ttf",
+        "background_mode": "stroke_erase",
+        "erased_ink_pixels": 4486,
+        "inpaint": "none",
+        "font_size": 34,
+        "font_weight": 900,
+        "lines": [
+          "警告"
+        ],
+        "angle": 0.0,
+        "italic": 0,
+        "tracking": 0.06,
+        "polarity": "dark",
+        "ink_rgb": [
+          0,
+          0,
+          0
+        ],
+        "background_rgb": [
+          200,
+          105,
+          0
+        ],
+        "text_rgba": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "stroke_width": 0,
+        "stroke_rgba": null,
+        "outline_detected": false,
+        "halo": {
+          "alpha": 0.12,
+          "radius": 2.04
+        },
+        "blend": "texture",
+        "texture_strength": 0.8,
+        "align": "original",
+        "flip": "none",
+        "arc": null,
+        "warnings": []
+      },
+      "cleanup_style": {
+        "ink": "dark",
+        "inpaint": "flat",
+        "flat_rgba": [
+          204,
+          108,
+          0,
+          255
+        ],
+        "erase_padding": 2
+      },
+      "drawing_style": {
+        "ink": "dark",
+        "inpaint": "flat",
+        "flat_rgba": [
+          204,
+          108,
+          0,
+          255
+        ],
+        "erase_padding": 2,
+        "font": "D:\\StaticHanHua\\Tools\\Fonts\\NotoSC\\NotoSansSC-variable.ttf"
+      }
+    },
+    {
+      "image_id": "059be06fa135553c796caf8c4bdb9ca651032e8c9441cca7d4acf6dc31a02cc3",
+      "box": [
+        42.496,
+        211.456,
+        216.064,
+        234.752
+      ],
+      "text": "易燃",
+      "csv_row": 16,
+      "sources": [
+        {
+          "path": "sharedassets3.assets__43__tex_sign_warning_flammable.png",
+          "file_sha256": "a3e5dfafc0ba1d61626813f3261964df29dc97772165b522ae70450fbd972090",
+          "image_id": "059be06fa135553c796caf8c4bdb9ca651032e8c9441cca7d4acf6dc31a02cc3",
+          "width": 256,
+          "height": 256,
+          "provenance": {
+            "file": "sharedassets3.assets",
+            "id": 43,
+            "type": "Texture2D",
+            "name": "tex_sign_warning_flammable",
+            "image": "sharedassets3.assets__43__tex_sign_warning_flammable.png",
+            "size": [
+              256,
+              256
+            ]
+          }
+        }
+      ],
+      "mask_rgba": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "text_rgba": [
+        0,
+        0,
+        0,
+        255
+      ],
+      "rendering": {
+        "look": "matched",
+        "font": "NotoSansSC-variable.ttf",
+        "background_mode": "stroke_erase",
+        "erased_ink_pixels": 2786,
+        "inpaint": "none",
+        "font_size": 24,
+        "font_weight": 900,
+        "lines": [
+          "易燃"
+        ],
+        "angle": 0.0,
+        "italic": 0,
+        "tracking": 0.06,
+        "polarity": "dark",
+        "ink_rgb": [
+          0,
+          0,
+          0
+        ],
+        "background_rgb": [
+          208,
+          110,
+          0
+        ],
+        "text_rgba": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "stroke_width": 0,
+        "stroke_rgba": null,
+        "outline_detected": false,
+        "halo": {
+          "alpha": 0.12,
+          "radius": 1.44
+        },
+        "blend": "texture",
+        "texture_strength": 0.8,
+        "align": "original",
+        "flip": "none",
+        "arc": null,
+        "warnings": []
+      },
+      "cleanup_style": {},
+      "drawing_style": {
+        "font": "D:\\StaticHanHua\\Tools\\Fonts\\NotoSC\\NotoSansSC-variable.ttf"
+      }
+    },
+    {
+      "image_id": "0668e3d1f7174f6a38f67710ec2f2ee8bc446dfa37c5cb1e20609dd85aeaae27",
+      "box": [
+        27.264,
+        4.864,
+        102.272,
+        124.416
+      ],
+      "text": "对战",
+      "csv_row": 7,
+      "sources": [
+        {
+          "path": "resources.assets__402__Icon_Vs.png",
+          "file_sha256": "5e17ff62e2a924c105c1355c8ee2c42e882bde1262a0d7b853460f78c672472f",
+          "image_id": "0668e3d1f7174f6a38f67710ec2f2ee8bc446dfa37c5cb1e20609dd85aeaae27",
+          "width": 128,
+          "height": 128,
+          "provenance": {
+            "file": "resources.assets",
+            "id": 402,
+            "type": "Texture2D",
+            "name": "Icon_Vs",
+            "image": "resources.assets__402__Icon_Vs.png",
+            "size": [
+              128,
+              128
+            ]
+          }
+        }
+      ],
+      "mask_rgba": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "text_rgba": [
+        255,
+        255,
+        255,
+        255
+      ],
+      "rendering": {
+        "look": "matched",
+        "font": "NotoSansSC-variable.ttf",
+        "protected_rule_pixels": 0,
+        "background_mode": "transparent_text_replacement",
+        "erased_ink_pixels": 2664,
+        "font_size": 48,
+        "font_weight": 700,
+        "lines": [
+          "对",
+          "战"
+        ],
+        "angle": 0.0,
+        "italic": 0,
+        "tracking": 0.06,
+        "polarity": "transparent",
+        "ink_rgb": [
+          255,
+          255,
+          255
+        ],
+        "background_rgb": null,
+        "text_rgba": [
+          255,
+          255,
+          255,
+          255
+        ],
+        "stroke_width": 0,
+        "stroke_rgba": null,
+        "outline_detected": false,
+        "halo": {
+          "alpha": 0.0,
+          "radius": 2.88
+        },
+        "blend": "normal",
+        "texture_strength": 0,
+        "align": "original",
+        "flip": "none",
+        "arc": null,
+        "warnings": []
+      },
+      "cleanup_style": {},
+      "drawing_style": {
+        "font": "D:\\StaticHanHua\\Tools\\Fonts\\NotoSC\\NotoSansSC-variable.ttf"
+      }
+    },
+    {
+      "image_id": "25d26f90bd14ffe9cb93b59dbcbffce6dfed11e4b5800fc9e0e3763bcab90a32",
+      "box": [
+        36.096,
+        26.624,
+        221.696,
+        60.416
+      ],
+      "text": "警告",
+      "csv_row": 22,
+      "sources": [
+        {
+          "path": "sharedassets2.assets__418__tex_sign_warning_high_voltage.png",
+          "file_sha256": "0998a508378ad0954f5bbd94b461dd5dedee92c8ff61a1487a2a728840b5aa1e",
+          "image_id": "25d26f90bd14ffe9cb93b59dbcbffce6dfed11e4b5800fc9e0e3763bcab90a32",
+          "width": 256,
+          "height": 256,
+          "provenance": {
+            "file": "sharedassets2.assets",
+            "id": 418,
+            "type": "Texture2D",
+            "name": "tex_sign_warning_high_voltage",
+            "image": "sharedassets2.assets__418__tex_sign_warning_high_voltage.png",
+            "size": [
+              256,
+              256
+            ]
+          }
+        }
+      ],
+      "mask_rgba": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "text_rgba": [
+        0,
+        0,
+        0,
+        255
+      ],
+      "rendering": {
+        "look": "matched",
+        "font": "NotoSansSC-variable.ttf",
+        "background_mode": "stroke_erase",
+        "erased_ink_pixels": 4486,
+        "inpaint": "none",
+        "font_size": 34,
+        "font_weight": 900,
+        "lines": [
+          "警告"
+        ],
+        "angle": 0.0,
+        "italic": 0,
+        "tracking": 0.06,
+        "polarity": "dark",
+        "ink_rgb": [
+          0,
+          0,
+          0
+        ],
+        "background_rgb": [
+          200,
+          105,
+          0
+        ],
+        "text_rgba": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "stroke_width": 0,
+        "stroke_rgba": null,
+        "outline_detected": false,
+        "halo": {
+          "alpha": 0.12,
+          "radius": 2.04
+        },
+        "blend": "texture",
+        "texture_strength": 0.8,
+        "align": "original",
+        "flip": "none",
+        "arc": null,
+        "warnings": []
+      },
+      "cleanup_style": {
+        "ink": "dark",
+        "inpaint": "flat",
+        "flat_rgba": [
+          204,
+          108,
+          0,
+          255
+        ],
+        "erase_padding": 2
+      },
+      "drawing_style": {
+        "ink": "dark",
+        "inpaint": "flat",
+        "flat_rgba": [
+          204,
+          108,
+          0,
+          255
+        ],
+        "erase_padding": 2,
+        "font": "D:\\StaticHanHua\\Tools\\Fonts\\NotoSC\\NotoSansSC-variable.ttf"
+      }
+    },
+    {
+      "image_id": "25d26f90bd14ffe9cb93b59dbcbffce6dfed11e4b5800fc9e0e3763bcab90a32",
+      "box": [
+        24.32,
+        211.456,
+        234.752,
+        234.752
+      ],
+      "text": "高压危险",
+      "csv_row": 24,
+      "sources": [
+        {
+          "path": "sharedassets2.assets__418__tex_sign_warning_high_voltage.png",
+          "file_sha256": "0998a508378ad0954f5bbd94b461dd5dedee92c8ff61a1487a2a728840b5aa1e",
+          "image_id": "25d26f90bd14ffe9cb93b59dbcbffce6dfed11e4b5800fc9e0e3763bcab90a32",
+          "width": 256,
+          "height": 256,
+          "provenance": {
+            "file": "sharedassets2.assets",
+            "id": 418,
+            "type": "Texture2D",
+            "name": "tex_sign_warning_high_voltage",
+            "image": "sharedassets2.assets__418__tex_sign_warning_high_voltage.png",
+            "size": [
+              256,
+              256
+            ]
+          }
+        }
+      ],
+      "mask_rgba": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "text_rgba": [
+        0,
+        0,
+        0,
+        255
+      ],
+      "rendering": {
+        "look": "matched",
+        "font": "NotoSansSC-variable.ttf",
+        "background_mode": "stroke_erase",
+        "erased_ink_pixels": 3258,
+        "inpaint": "none",
+        "font_size": 23,
+        "font_weight": 900,
+        "lines": [
+          "高压危险"
+        ],
+        "angle": 0.0,
+        "italic": 0,
+        "tracking": 0.06,
+        "polarity": "dark",
+        "ink_rgb": [
+          0,
+          0,
+          0
+        ],
+        "background_rgb": [
+          208,
+          110,
+          0
+        ],
+        "text_rgba": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "stroke_width": 0,
+        "stroke_rgba": null,
+        "outline_detected": false,
+        "halo": {
+          "alpha": 0.12,
+          "radius": 1.38
+        },
+        "blend": "texture",
+        "texture_strength": 0.8,
+        "align": "original",
+        "flip": "none",
+        "arc": null,
+        "warnings": []
+      },
+      "cleanup_style": {},
+      "drawing_style": {
+        "font": "D:\\StaticHanHua\\Tools\\Fonts\\NotoSC\\NotoSansSC-variable.ttf"
+      }
+    },
+    {
+      "image_id": "53038a2da1cd024a23319994936e40d3e449d511f511d9881ec6455df34f4ce7",
+      "box": [
+        120.832,
+        32.64,
+        228.864,
+        50.048
+      ],
+      "text": "警告",
+      "csv_row": 22,
+      "sources": [
+        {
+          "path": "sharedassets2.assets__413__tex_sign_warning_sudden_drop_CUSTOM.png",
+          "file_sha256": "a66f1b628489899abd24bdcf69a546ae2ae1cc5ff06182a8239365fcb126057c",
+          "image_id": "53038a2da1cd024a23319994936e40d3e449d511f511d9881ec6455df34f4ce7",
+          "width": 256,
+          "height": 128,
+          "provenance": {
+            "file": "sharedassets2.assets",
+            "id": 413,
+            "type": "Texture2D",
+            "name": "tex_sign_warning_sudden_drop_CUSTOM",
+            "image": "sharedassets2.assets__413__tex_sign_warning_sudden_drop_CUSTOM.png",
+            "size": [
+              256,
+              128
+            ]
+          }
+        }
+      ],
+      "mask_rgba": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "text_rgba": [
+        16,
+        48,
+        24,
+        255
+      ],
+      "rendering": {
+        "look": "matched",
+        "font": "NotoSansSC-variable.ttf",
+        "background_mode": "stroke_erase",
+        "erased_ink_pixels": 1818,
+        "inpaint": "none",
+        "font_size": 19,
+        "font_weight": 900,
+        "lines": [
+          "警告"
+        ],
+        "angle": 0.0,
+        "italic": 0,
+        "tracking": 0.06,
+        "polarity": "dark",
+        "ink_rgb": [
+          16,
+          48,
+          24
+        ],
+        "background_rgb": [
+          225,
+          197,
+          49
+        ],
+        "text_rgba": [
+          16,
+          48,
+          24,
+          255
+        ],
+        "stroke_width": 0,
+        "stroke_rgba": null,
+        "outline_detected": false,
+        "halo": {
+          "alpha": 0.12,
+          "radius": 1.14
+        },
+        "blend": "texture",
+        "texture_strength": 0.8,
+        "align": "original",
+        "flip": "none",
+        "arc": null,
+        "warnings": []
+      },
+      "cleanup_style": {
+        "ink": "dark",
+        "inpaint": "flat",
+        "flat_rgba": [
+          225,
+          196,
+          51,
+          255
+        ],
+        "erase_padding": 2
+      },
+      "drawing_style": {
+        "ink": "dark",
+        "inpaint": "flat",
+        "flat_rgba": [
+          225,
+          196,
+          51,
+          255
+        ],
+        "erase_padding": 2,
+        "font": "D:\\StaticHanHua\\Tools\\Fonts\\NotoSC\\NotoSansSC-variable.ttf"
+      }
+    },
+    {
+      "image_id": "53038a2da1cd024a23319994936e40d3e449d511f511d9881ec6455df34f4ce7",
+      "box": [
+        134.144,
+        54.912,
+        213.76,
+        87.936
+      ],
+      "text": "当心落差",
+      "csv_row": 23,
+      "sources": [
+        {
+          "path": "sharedassets2.assets__413__tex_sign_warning_sudden_drop_CUSTOM.png",
+          "file_sha256": "a66f1b628489899abd24bdcf69a546ae2ae1cc5ff06182a8239365fcb126057c",
+          "image_id": "53038a2da1cd024a23319994936e40d3e449d511f511d9881ec6455df34f4ce7",
+          "width": 256,
+          "height": 128,
+          "provenance": {
+            "file": "sharedassets2.assets",
+            "id": 413,
+            "type": "Texture2D",
+            "name": "tex_sign_warning_sudden_drop_CUSTOM",
+            "image": "sharedassets2.assets__413__tex_sign_warning_sudden_drop_CUSTOM.png",
+            "size": [
+              256,
+              128
+            ]
+          }
+        }
+      ],
+      "mask_rgba": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "text_rgba": [
+        16,
+        48,
+        24,
+        255
+      ],
+      "rendering": {
+        "look": "matched",
+        "font": "NotoSansSC-variable.ttf",
+        "background_mode": "stroke_erase",
+        "erased_ink_pixels": 1632,
+        "inpaint": "none",
+        "font_size": 19,
+        "font_weight": 900,
+        "lines": [
+          "当心落差"
+        ],
+        "angle": 0.0,
+        "italic": 0,
+        "tracking": 0.06,
+        "polarity": "dark",
+        "ink_rgb": [
+          16,
+          48,
+          24
+        ],
+        "background_rgb": [
+          225,
+          199,
+          51
+        ],
+        "text_rgba": [
+          16,
+          48,
+          24,
+          255
+        ],
+        "stroke_width": 0,
+        "stroke_rgba": null,
+        "outline_detected": false,
+        "halo": {
+          "alpha": 0.12,
+          "radius": 1.14
+        },
+        "blend": "texture",
+        "texture_strength": 0.8,
+        "align": "original",
+        "flip": "none",
+        "arc": null,
+        "warnings": []
+      },
+      "cleanup_style": {
+        "ink": "dark",
+        "inpaint": "flat",
+        "flat_rgba": [
+          225,
+          196,
+          51,
+          255
+        ],
+        "erase_padding": 2
+      },
+      "drawing_style": {
+        "ink": "dark",
+        "inpaint": "flat",
+        "flat_rgba": [
+          225,
+          196,
+          51,
+          255
+        ],
+        "erase_padding": 2,
+        "font": "D:\\StaticHanHua\\Tools\\Fonts\\NotoSC\\NotoSansSC-variable.ttf"
+      }
+    },
+    {
+      "image_id": "87e3dbb54ad065a136073c7fb10b317fbf9a831e5e546937c7d2dd9976404f04",
+      "box": [
+        119.04,
+        25.856,
+        229.888,
+        98.944
+      ],
+      "text": "正在观察\n正在记录\n正在评估\n你",
+      "csv_row": 21,
+      "sources": [
+        {
+          "path": "sharedassets2.assets__291__tex_sign_warning_cctv_CUSTOM.png",
+          "file_sha256": "30c373466cfe36f57cabbdd9c8f4d2f5e68fc2ca7423cdc9ff1291f9b827ae99",
+          "image_id": "87e3dbb54ad065a136073c7fb10b317fbf9a831e5e546937c7d2dd9976404f04",
+          "width": 256,
+          "height": 128,
+          "provenance": {
+            "file": "sharedassets2.assets",
+            "id": 291,
+            "type": "Texture2D",
+            "name": "tex_sign_warning_cctv_CUSTOM",
+            "image": "sharedassets2.assets__291__tex_sign_warning_cctv_CUSTOM.png",
+            "size": [
+              256,
+              128
+            ]
+          }
+        }
+      ],
+      "mask_rgba": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "text_rgba": [
+        16,
+        48,
+        24,
+        255
+      ],
+      "rendering": {
+        "look": "matched",
+        "font": "NotoSansSC-variable.ttf",
+        "background_mode": "stroke_erase",
+        "erased_ink_pixels": 4763,
+        "inpaint": "none",
+        "font_size": 13,
+        "font_weight": 900,
+        "lines": [
+          "正在观察",
+          "正在记录",
+          "正在评估",
+          "你"
+        ],
+        "angle": 0.0,
+        "italic": 0,
+        "tracking": 0.0,
+        "polarity": "dark",
+        "ink_rgb": [
+          16,
+          48,
+          24
+        ],
+        "background_rgb": [
+          228,
+          200,
+          49
+        ],
+        "text_rgba": [
+          16,
+          48,
+          24,
+          255
+        ],
+        "stroke_width": 0,
+        "stroke_rgba": null,
+        "outline_detected": false,
+        "halo": {
+          "alpha": 0.12,
+          "radius": 1.0
+        },
+        "blend": "texture",
+        "texture_strength": 0.8,
+        "align": "original",
+        "flip": "none",
+        "arc": null,
+        "warnings": []
+      },
+      "cleanup_style": {
+        "ink": "dark",
+        "inpaint": "flat",
+        "flat_rgba": [
+          231,
+          203,
+          49,
+          255
+        ],
+        "erase_padding": 2
+      },
+      "drawing_style": {
+        "ink": "dark",
+        "inpaint": "flat",
+        "flat_rgba": [
+          231,
+          203,
+          49,
+          255
+        ],
+        "erase_padding": 2,
+        "font": "D:\\StaticHanHua\\Tools\\Fonts\\NotoSC\\NotoSansSC-variable.ttf"
+      }
+    },
+    {
+      "image_id": "2afdd25ff45e94d2b75f2fde019b223b3b0a9a7544b7513c7b794409c9189665",
+      "box": [
+        67.2,
+        551.88,
+        132.48,
+        576.72
+      ],
+      "text": "标题",
+      "csv_row": 2,
+      "sources": [
+        {
+          "path": "resources.assets__1078__Components7.png",
+          "file_sha256": "30f6bd9ac8816e05481272c4211c954a5b23b2027e10fdcf018158bf0e47adce",
+          "image_id": "2afdd25ff45e94d2b75f2fde019b223b3b0a9a7544b7513c7b794409c9189665",
+          "width": 1920,
+          "height": 1080,
+          "provenance": {
+            "file": "resources.assets",
+            "id": 1078,
+            "type": "Texture2D",
+            "name": "Components7",
+            "image": "resources.assets__1078__Components7.png",
+            "size": [
+              1920,
+              1080
+            ]
+          }
+        }
+      ],
+      "mask_rgba": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "text_rgba": [
+        0,
+        162,
+        255,
+        255
+      ],
+      "rendering": {
+        "look": "matched",
+        "font": "NotoSansSC-variable.ttf",
+        "background_mode": "stroke_erase",
+        "erased_ink_pixels": 1240,
+        "inpaint": "none",
+        "font_size": 24,
+        "font_weight": 900,
+        "lines": [
+          "标题"
+        ],
+        "angle": 0.0,
+        "italic": 0,
+        "tracking": 0.06,
+        "polarity": "light",
+        "ink_rgb": [
+          0,
+          158,
+          255
+        ],
+        "background_rgb": [
+          4,
+          24,
+          40
+        ],
+        "text_rgba": [
+          0,
+          158,
+          255,
+          255
+        ],
+        "stroke_width": 0,
+        "stroke_rgba": null,
+        "outline_detected": false,
+        "halo": {
+          "alpha": 0.12,
+          "radius": 1.44
+        },
+        "blend": "texture",
+        "texture_strength": 0.8,
+        "align": "original",
+        "flip": "none",
+        "arc": null,
+        "warnings": []
+      },
+      "cleanup_style": {
+        "ink": "light",
+        "ink_tolerance": 65,
+        "inpaint": "flat",
+        "flat_rgba": [
+          4,
+          24,
+          40,
+          255
+        ],
+        "erase_padding": 3
+      },
+      "drawing_style": {
+        "ink": "light",
+        "ink_tolerance": 65,
+        "inpaint": "flat",
+        "flat_rgba": [
+          4,
+          24,
+          40,
+          255
+        ],
+        "erase_padding": 3,
+        "font": "D:\\StaticHanHua\\Tools\\Fonts\\NotoSC\\NotoSansSC-variable.ttf"
+      }
+    },
+    {
+      "image_id": "2afdd25ff45e94d2b75f2fde019b223b3b0a9a7544b7513c7b794409c9189665",
+      "box": [
+        49.92,
+        599.4,
+        345.6,
+        681.48
+      ],
+      "text": "这里是文本说明和\n步骤说明区。GUI很酷，\n喜欢的话请支持我。\n谢谢，朋友们。",
+      "csv_row": 3,
+      "sources": [
+        {
+          "path": "resources.assets__1078__Components7.png",
+          "file_sha256": "30f6bd9ac8816e05481272c4211c954a5b23b2027e10fdcf018158bf0e47adce",
+          "image_id": "2afdd25ff45e94d2b75f2fde019b223b3b0a9a7544b7513c7b794409c9189665",
+          "width": 1920,
+          "height": 1080,
+          "provenance": {
+            "file": "resources.assets",
+            "id": 1078,
+            "type": "Texture2D",
+            "name": "Components7",
+            "image": "resources.assets__1078__Components7.png",
+            "size": [
+              1920,
+              1080
+            ]
+          }
+        }
+      ],
+      "mask_rgba": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "text_rgba": [
+        206,
+        235,
+        247,
+        255
+      ],
+      "rendering": {
+        "look": "matched",
+        "font": "NotoSansSC-variable.ttf",
+        "background_mode": "stroke_erase",
+        "erased_ink_pixels": 12087,
+        "inpaint": "none",
+        "font_size": 15,
+        "font_weight": 900,
+        "lines": [
+          "这里是文本说明和",
+          "步骤说明区。GUI很酷，",
+          "喜欢的话请支持我。",
+          "谢谢，朋友们。"
+        ],
+        "angle": 0.0,
+        "italic": 0,
+        "tracking": 0.0,
+        "polarity": "light",
+        "ink_rgb": [
+          206,
+          235,
+          247
+        ],
+        "background_rgb": [
+          4,
+          24,
+          40
+        ],
+        "text_rgba": [
+          206,
+          235,
+          247,
+          255
+        ],
+        "stroke_width": 0,
+        "stroke_rgba": null,
+        "outline_detected": false,
+        "halo": {
+          "alpha": 0.12,
+          "radius": 1.0
+        },
+        "blend": "texture",
+        "texture_strength": 0.8,
+        "align": "original",
+        "flip": "none",
+        "arc": null,
+        "warnings": []
+      },
+      "cleanup_style": {},
+      "drawing_style": {
+        "font": "D:\\StaticHanHua\\Tools\\Fonts\\NotoSC\\NotoSansSC-variable.ttf"
+      }
+    },
+    {
+      "image_id": "8f7104a867c0ef96106faed8a8eb43a4c0f0be5388d61b06a9751f4bb641fc67",
+      "box": [
+        398.336,
+        101.376,
+        613.376,
+        142.848
+      ],
+      "text": "Cluster实验室",
+      "csv_row": 28,
+      "sources": [
+        {
+          "path": "sharedassets8.assets__68__PosterMockup05b.png",
+          "file_sha256": "bf48d9ffe183cbce7845786b1bd1177e53ebf06aae5ca13ce83634aec831b845",
+          "image_id": "8f7104a867c0ef96106faed8a8eb43a4c0f0be5388d61b06a9751f4bb641fc67",
+          "width": 1024,
+          "height": 512,
+          "provenance": {
+            "file": "sharedassets8.assets",
+            "id": 68,
+            "type": "Texture2D",
+            "name": "PosterMockup05b",
+            "image": "sharedassets8.assets__68__PosterMockup05b.png",
+            "size": [
+              1024,
+              512
+            ]
+          }
+        }
+      ],
+      "mask_rgba": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "text_rgba": [
+        255,
+        255,
+        255,
+        255
+      ],
+      "rendering": {
+        "look": "matched",
+        "font": "NotoSansSC-variable.ttf",
+        "background_mode": "stroke_erase",
+        "erased_ink_pixels": 4168,
+        "inpaint": "none",
+        "font_size": 32,
+        "font_weight": 900,
+        "lines": [
+          "Cluster实验室"
+        ],
+        "angle": 0.0,
+        "italic": 0,
+        "tracking": 0.0,
+        "polarity": "light",
+        "ink_rgb": [
+          255,
+          255,
+          255
+        ],
+        "background_rgb": [
+          54,
+          59,
+          51
+        ],
+        "text_rgba": [
+          255,
+          255,
+          255,
+          255
+        ],
+        "stroke_width": 0,
+        "stroke_rgba": null,
+        "outline_detected": false,
+        "halo": {
+          "alpha": 0.12,
+          "radius": 1.92
+        },
+        "blend": "texture",
+        "texture_strength": 0.8,
+        "align": "original",
+        "flip": "none",
+        "arc": null,
+        "warnings": []
+      },
+      "cleanup_style": {},
+      "drawing_style": {
+        "font": "D:\\StaticHanHua\\Tools\\Fonts\\NotoSC\\NotoSansSC-variable.ttf"
+      }
+    },
+    {
+      "image_id": "8f7104a867c0ef96106faed8a8eb43a4c0f0be5388d61b06a9751f4bb641fc67",
+      "box": [
+        307.2,
+        177.152,
+        747.52,
+        333.312
+      ],
+      "text": "所有员工\n必须自行购买\n实验器材及\n安全设备",
+      "csv_row": 29,
+      "sources": [
+        {
+          "path": "sharedassets8.assets__68__PosterMockup05b.png",
+          "file_sha256": "bf48d9ffe183cbce7845786b1bd1177e53ebf06aae5ca13ce83634aec831b845",
+          "image_id": "8f7104a867c0ef96106faed8a8eb43a4c0f0be5388d61b06a9751f4bb641fc67",
+          "width": 1024,
+          "height": 512,
+          "provenance": {
+            "file": "sharedassets8.assets",
+            "id": 68,
+            "type": "Texture2D",
+            "name": "PosterMockup05b",
+            "image": "sharedassets8.assets__68__PosterMockup05b.png",
+            "size": [
+              1024,
+              512
+            ]
+          }
+        }
+      ],
+      "mask_rgba": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "text_rgba": [
+        247,
+        251,
+        247,
+        255
+      ],
+      "rendering": {
+        "look": "matched",
+        "font": "NotoSansSC-variable.ttf",
+        "background_mode": "stroke_erase",
+        "erased_ink_pixels": 55012,
+        "inpaint": "none",
+        "font_size": 29,
+        "font_weight": 700,
+        "lines": [
+          "所有员工",
+          "必须自行购买",
+          "实验器材及",
+          "安全设备"
+        ],
+        "angle": 0.0,
+        "italic": 0,
+        "tracking": 0.0,
+        "polarity": "light",
+        "ink_rgb": [
+          247,
+          251,
+          247
+        ],
+        "background_rgb": [
+          46,
+          51,
+          44
+        ],
+        "text_rgba": [
+          247,
+          251,
+          247,
+          255
+        ],
+        "stroke_width": 0,
+        "stroke_rgba": null,
+        "outline_detected": false,
+        "halo": {
+          "alpha": 0.12,
+          "radius": 1.74
+        },
+        "blend": "texture",
+        "texture_strength": 0.8,
+        "align": "original",
+        "flip": "none",
+        "arc": null,
+        "warnings": []
+      },
+      "cleanup_style": {
+        "ink": "light",
+        "inpaint": "flat",
+        "flat_rgba": [
+          46,
+          51,
+          44,
+          255
+        ],
+        "erase_padding": 6
+      },
+      "drawing_style": {
+        "ink": "light",
+        "inpaint": "flat",
+        "flat_rgba": [
+          46,
+          51,
+          44,
+          255
+        ],
+        "erase_padding": 6,
+        "font": "D:\\StaticHanHua\\Tools\\Fonts\\NotoSC\\NotoSansSC-variable.ttf"
+      }
+    },
+    {
+      "image_id": "9ce370cd495711311adca41289dac1150c34131259f3de8629894b4f1a99be7e",
+      "box": [
+        28.928,
+        89.6,
+        68.864,
+        97.792
+      ],
+      "text": "功能",
+      "csv_row": 20,
+      "sources": [
+        {
+          "path": "sharedassets2.assets__265__Monitor3.png",
+          "file_sha256": "afe7c936bd870f33a3236c65163b57c48ff6bbcc69f8460ffc5eab5b4f6ca250",
+          "image_id": "9ce370cd495711311adca41289dac1150c34131259f3de8629894b4f1a99be7e",
+          "width": 256,
+          "height": 256,
+          "provenance": {
+            "file": "sharedassets2.assets",
+            "id": 265,
+            "type": "Texture2D",
+            "name": "Monitor3",
+            "image": "sharedassets2.assets__265__Monitor3.png",
+            "size": [
+              256,
+              256
+            ]
+          }
+        }
+      ],
+      "mask_rgba": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "text_rgba": [
+        132,
+        134,
+        132,
+        255
+      ],
+      "rendering": {
+        "look": "matched",
+        "font": "NotoSansSC-variable.ttf",
+        "background_mode": "stroke_erase",
+        "erased_ink_pixels": 314,
+        "inpaint": "none",
+        "font_size": 8,
+        "font_weight": 900,
+        "lines": [
+          "功能"
+        ],
+        "angle": 0.0,
+        "italic": 0,
+        "tracking": 0.06,
+        "polarity": "light",
+        "ink_rgb": [
+          132,
+          134,
+          132
+        ],
+        "background_rgb": [
+          24,
+          28,
+          24
+        ],
+        "text_rgba": [
+          132,
+          134,
+          132,
+          255
+        ],
+        "stroke_width": 0,
+        "stroke_rgba": null,
+        "outline_detected": false,
+        "halo": {
+          "alpha": 0.12,
+          "radius": 1.0
+        },
+        "blend": "texture",
+        "texture_strength": 0.8,
+        "align": "original",
+        "flip": "none",
+        "arc": null,
+        "warnings": []
+      },
+      "cleanup_style": {
+        "ink": "light",
+        "inpaint": "flat",
+        "erase_padding": 2
+      },
+      "drawing_style": {
+        "ink": "light",
+        "inpaint": "flat",
+        "erase_padding": 2,
+        "font": "D:\\StaticHanHua\\Tools\\Fonts\\NotoSC\\NotoSansSC-variable.ttf"
+      }
+    },
+    {
+      "image_id": "9ce370cd495711311adca41289dac1150c34131259f3de8629894b4f1a99be7e",
+      "box": [
+        182.528,
+        196.096,
+        224.512,
+        204.8
+      ],
+      "text": "功能",
+      "csv_row": 20,
+      "sources": [
+        {
+          "path": "sharedassets2.assets__265__Monitor3.png",
+          "file_sha256": "afe7c936bd870f33a3236c65163b57c48ff6bbcc69f8460ffc5eab5b4f6ca250",
+          "image_id": "9ce370cd495711311adca41289dac1150c34131259f3de8629894b4f1a99be7e",
+          "width": 256,
+          "height": 256,
+          "provenance": {
+            "file": "sharedassets2.assets",
+            "id": 265,
+            "type": "Texture2D",
+            "name": "Monitor3",
+            "image": "sharedassets2.assets__265__Monitor3.png",
+            "size": [
+              256,
+              256
+            ]
+          }
+        }
+      ],
+      "mask_rgba": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "text_rgba": [
+        126,
+        128,
+        126,
+        255
+      ],
+      "rendering": {
+        "look": "matched",
+        "font": "NotoSansSC-variable.ttf",
+        "background_mode": "stroke_erase",
+        "erased_ink_pixels": 293,
+        "inpaint": "none",
+        "font_size": 8,
+        "font_weight": 900,
+        "lines": [
+          "功能"
+        ],
+        "angle": 0.0,
+        "italic": 0,
+        "tracking": 0.06,
+        "polarity": "light",
+        "ink_rgb": [
+          126,
+          128,
+          126
+        ],
+        "background_rgb": [
+          20,
+          20,
+          20
+        ],
+        "text_rgba": [
+          126,
+          128,
+          126,
+          255
+        ],
+        "stroke_width": 0,
+        "stroke_rgba": null,
+        "outline_detected": false,
+        "halo": {
+          "alpha": 0.12,
+          "radius": 1.0
+        },
+        "blend": "texture",
+        "texture_strength": 0.8,
+        "align": "original",
+        "flip": "none",
+        "arc": null,
+        "warnings": []
+      },
+      "cleanup_style": {
+        "ink": "light",
+        "inpaint": "flat",
+        "erase_padding": 2
+      },
+      "drawing_style": {
+        "ink": "light",
+        "inpaint": "flat",
+        "erase_padding": 2,
+        "font": "D:\\StaticHanHua\\Tools\\Fonts\\NotoSC\\NotoSansSC-variable.ttf"
+      }
+    },
+    {
+      "image_id": "ad94701bccae002669aacdebaadfa6ed94c180f612c72d32c39fb7cc12a7b3df",
+      "box": [
+        109.568,
+        51.2,
+        504.832,
+        173.568
+      ],
+      "text": "好工匠\n从不\n怪罪工具",
+      "csv_row": 25,
+      "sources": [
+        {
+          "path": "sharedassets8.assets__140__PosterMockup08b.png",
+          "file_sha256": "6f2a765012303c7f6de63ea5beda95728c2120983433d9004e45d7ad9994ce18",
+          "image_id": "ad94701bccae002669aacdebaadfa6ed94c180f612c72d32c39fb7cc12a7b3df",
+          "width": 1024,
+          "height": 512,
+          "provenance": {
+            "file": "sharedassets8.assets",
+            "id": 140,
+            "type": "Texture2D",
+            "name": "PosterMockup08b",
+            "image": "sharedassets8.assets__140__PosterMockup08b.png",
+            "size": [
+              1024,
+              512
+            ]
+          }
+        }
+      ],
+      "mask_rgba": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "text_rgba": [
+        162,
+        49,
+        52,
+        255
+      ],
+      "rendering": {
+        "look": "matched",
+        "font": "NotoSansSC-variable.ttf",
+        "erase_clip_sha256": "f91780d4f26fd83b99603a5d95e5017cdbaba56d1256233a303790fa0cfe1986",
+        "background_mode": "stroke_erase",
+        "erased_ink_pixels": 20565,
+        "inpaint": "none",
+        "font_size": 30,
+        "font_weight": 750,
+        "lines": [
+          "好工匠",
+          "从不",
+          "怪罪工具"
+        ],
+        "angle": 0.0,
+        "italic": 0,
+        "tracking": 0.0,
+        "polarity": "dark",
+        "ink_rgb": [
+          162,
+          49,
+          51
+        ],
+        "background_rgb": [
+          162,
+          49,
+          52
+        ],
+        "text_rgba": [
+          161,
+          211,
+          204,
+          255
+        ],
+        "stroke_width": 2,
+        "stroke_rgba": [
+          20,
+          16,
+          15,
+          255
+        ],
+        "outline_detected": true,
+        "halo": {
+          "alpha": 0.12,
+          "radius": 1.8
+        },
+        "blend": "texture",
+        "texture_strength": 0.8,
+        "align": "original",
+        "flip": "none",
+        "arc": null,
+        "warnings": [
+          "auto ink picked [162, 49, 51]; rival stroke color [33, 20, 21]: if the wrong strokes were erased set ink to [33, 20, 21]"
+        ]
+      },
+      "cleanup_style": {
+        "erase_inks": [
+          [
+            255,
+            255,
+            255
+          ],
+          [
+            157,
+            206,
+            203
+          ],
+          [
+            15,
+            14,
+            13
+          ]
+        ],
+        "ink_tolerance": 44,
+        "erase_padding": 3,
+        "inpaint": "lama",
+        "inpaint_margin": 16,
+        "erase_clip": "Work/image-clean-clip-12.png",
+        "erase_clip_sha256": "f91780d4f26fd83b99603a5d95e5017cdbaba56d1256233a303790fa0cfe1986"
+      },
+      "drawing_style": {
+        "erase_inks": [
+          [
+            255,
+            255,
+            255
+          ],
+          [
+            157,
+            206,
+            203
+          ],
+          [
+            15,
+            14,
+            13
+          ]
+        ],
+        "ink_tolerance": 44,
+        "erase_padding": 3,
+        "inpaint": "lama",
+        "inpaint_margin": 16,
+        "erase_clip": "Work/image-clean-clip-12.png",
+        "erase_clip_sha256": "f91780d4f26fd83b99603a5d95e5017cdbaba56d1256233a303790fa0cfe1986",
+        "font": "D:\\StaticHanHua\\Tools\\Fonts\\NotoSC\\NotoSansSC-variable.ttf",
+        "text_rgba": [
+          161,
+          211,
+          204,
+          255
+        ],
+        "font_weight": 750,
+        "stroke_width": 2,
+        "stroke_rgba": [
+          20,
+          16,
+          15,
+          255
+        ]
+      }
+    },
+    {
+      "image_id": "ad94701bccae002669aacdebaadfa6ed94c180f612c72d32c39fb7cc12a7b3df",
+      "box": [
+        117.76,
+        181.248,
+        495.616,
+        259.072
+      ],
+      "text": "其他人嘛\n就有",
+      "csv_row": 26,
+      "sources": [
+        {
+          "path": "sharedassets8.assets__140__PosterMockup08b.png",
+          "file_sha256": "6f2a765012303c7f6de63ea5beda95728c2120983433d9004e45d7ad9994ce18",
+          "image_id": "ad94701bccae002669aacdebaadfa6ed94c180f612c72d32c39fb7cc12a7b3df",
+          "width": 1024,
+          "height": 512,
+          "provenance": {
+            "file": "sharedassets8.assets",
+            "id": 140,
+            "type": "Texture2D",
+            "name": "PosterMockup08b",
+            "image": "sharedassets8.assets__140__PosterMockup08b.png",
+            "size": [
+              1024,
+              512
+            ]
+          }
+        }
+      ],
+      "mask_rgba": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "text_rgba": [
+        255,
+        251,
+        255,
+        255
+      ],
+      "rendering": {
+        "look": "matched",
+        "font": "NotoSansSC-variable.ttf",
+        "erase_clip_sha256": "f91780d4f26fd83b99603a5d95e5017cdbaba56d1256233a303790fa0cfe1986",
+        "background_mode": "stroke_erase",
+        "erased_ink_pixels": 14076,
+        "inpaint": "none",
+        "font_size": 31,
+        "font_weight": 740,
+        "lines": [
+          "其他人嘛",
+          "就有"
+        ],
+        "angle": 0.0,
+        "italic": 0,
+        "tracking": 0.06,
+        "polarity": "light",
+        "ink_rgb": [
+          249,
+          243,
+          247
+        ],
+        "background_rgb": [
+          162,
+          49,
+          52
+        ],
+        "text_rgba": [
+          255,
+          243,
+          219,
+          255
+        ],
+        "stroke_width": 2,
+        "stroke_rgba": [
+          20,
+          16,
+          15,
+          255
+        ],
+        "outline_detected": true,
+        "halo": {
+          "alpha": 0.12,
+          "radius": 1.86
+        },
+        "blend": "texture",
+        "texture_strength": 0.8,
+        "align": "original",
+        "flip": "none",
+        "arc": null,
+        "warnings": []
+      },
+      "cleanup_style": {
+        "erase_inks": [
+          [
+            255,
+            255,
+            255
+          ],
+          [
+            157,
+            206,
+            203
+          ],
+          [
+            15,
+            14,
+            13
+          ]
+        ],
+        "ink_tolerance": 44,
+        "erase_padding": 3,
+        "inpaint": "lama",
+        "inpaint_margin": 16,
+        "erase_clip": "Work/image-clean-clip-12.png",
+        "erase_clip_sha256": "f91780d4f26fd83b99603a5d95e5017cdbaba56d1256233a303790fa0cfe1986"
+      },
+      "drawing_style": {
+        "erase_inks": [
+          [
+            255,
+            255,
+            255
+          ],
+          [
+            157,
+            206,
+            203
+          ],
+          [
+            15,
+            14,
+            13
+          ]
+        ],
+        "ink_tolerance": 44,
+        "erase_padding": 3,
+        "inpaint": "lama",
+        "inpaint_margin": 16,
+        "erase_clip": "Work/image-clean-clip-12.png",
+        "erase_clip_sha256": "f91780d4f26fd83b99603a5d95e5017cdbaba56d1256233a303790fa0cfe1986",
+        "font": "D:\\StaticHanHua\\Tools\\Fonts\\NotoSC\\NotoSansSC-variable.ttf",
+        "text_rgba": [
+          255,
+          243,
+          219,
+          255
+        ],
+        "font_weight": 740,
+        "stroke_width": 2,
+        "stroke_rgba": [
+          20,
+          16,
+          15,
+          255
+        ]
+      }
+    },
+    {
+      "image_id": "edc80ec54a0eb157a47a2a7d658dc2c7d6be4c3ea8d3e9ab1f83cb8b779926ce",
+      "box": [
+        27.648,
+        333.824,
+        75.776,
+        345.088
+      ],
+      "text": "易燃",
+      "csv_row": 16,
+      "sources": [
+        {
+          "path": "sharedassets1.assets__66__HoboRoboPoster01.png",
+          "file_sha256": "556c03a383218213830173fb76c7f5c4a06e04093bfdfbd2fe3327c0fbcd7eb0",
+          "image_id": "edc80ec54a0eb157a47a2a7d658dc2c7d6be4c3ea8d3e9ab1f83cb8b779926ce",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "file": "sharedassets1.assets",
+            "id": 66,
+            "type": "Texture2D",
+            "name": "HoboRoboPoster01",
+            "image": "sharedassets1.assets__66__HoboRoboPoster01.png",
+            "size": [
+              1024,
+              1024
+            ]
+          }
+        }
+      ],
+      "mask_rgba": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "text_rgba": [
+        244,
+        170,
+        173,
+        255
+      ],
+      "rendering": {
+        "look": "matched",
+        "font": "NotoSansSC-variable.ttf",
+        "erase_clip_sha256": "b66426f1ca519e600b1ffd58c8783c6a9a56e98b43914a08c32360c47d276b4f",
+        "background_mode": "stroke_erase",
+        "erased_ink_pixels": 351,
+        "inpaint": "none",
+        "font_size": 12,
+        "font_weight": 700,
+        "lines": [
+          "易燃"
+        ],
+        "angle": 0.0,
+        "italic": 0,
+        "tracking": 0.06,
+        "polarity": "light",
+        "ink_rgb": [
+          244,
+          170,
+          173
+        ],
+        "background_rgb": [
+          239,
+          34,
+          41
+        ],
+        "text_rgba": [
+          255,
+          255,
+          255,
+          255
+        ],
+        "stroke_width": 0,
+        "stroke_rgba": null,
+        "outline_detected": false,
+        "halo": {
+          "alpha": 0.12,
+          "radius": 1.0
+        },
+        "blend": "texture",
+        "texture_strength": 0.8,
+        "align": "original",
+        "flip": "none",
+        "arc": null,
+        "warnings": []
+      },
+      "cleanup_style": {
+        "ink": "light",
+        "inpaint": "flat",
+        "flat_rgba": [
+          239,
+          34,
+          37,
+          255
+        ],
+        "erase_padding": 1,
+        "erase_clip": "Work/image-clean-clip-13.png",
+        "erase_clip_sha256": "b66426f1ca519e600b1ffd58c8783c6a9a56e98b43914a08c32360c47d276b4f"
+      },
+      "drawing_style": {
+        "ink": "light",
+        "inpaint": "flat",
+        "flat_rgba": [
+          239,
+          34,
+          37,
+          255
+        ],
+        "erase_padding": 1,
+        "erase_clip": "Work/image-clean-clip-13.png",
+        "erase_clip_sha256": "b66426f1ca519e600b1ffd58c8783c6a9a56e98b43914a08c32360c47d276b4f",
+        "font": "D:\\StaticHanHua\\Tools\\Fonts\\NotoSC\\NotoSansSC-variable.ttf",
+        "text_rgba": [
+          255,
+          255,
+          255,
+          255
+        ],
+        "font_weight": 700,
+        "stroke_width": 0
+      }
+    },
+    {
+      "image_id": "edc80ec54a0eb157a47a2a7d658dc2c7d6be4c3ea8d3e9ab1f83cb8b779926ce",
+      "box": [
+        89.088,
+        420.864,
+        615.424,
+        528.384
+      ],
+      "text": "要不是\nHOBO 出品",
+      "csv_row": 17,
+      "sources": [
+        {
+          "path": "sharedassets1.assets__66__HoboRoboPoster01.png",
+          "file_sha256": "556c03a383218213830173fb76c7f5c4a06e04093bfdfbd2fe3327c0fbcd7eb0",
+          "image_id": "edc80ec54a0eb157a47a2a7d658dc2c7d6be4c3ea8d3e9ab1f83cb8b779926ce",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "file": "sharedassets1.assets",
+            "id": 66,
+            "type": "Texture2D",
+            "name": "HoboRoboPoster01",
+            "image": "sharedassets1.assets__66__HoboRoboPoster01.png",
+            "size": [
+              1024,
+              1024
+            ]
+          }
+        }
+      ],
+      "mask_rgba": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "text_rgba": [
+        216,
+        221,
+        220,
+        255
+      ],
+      "rendering": {
+        "look": "matched",
+        "font": "NotoSansSC-variable.ttf",
+        "erase_clip_sha256": "b66426f1ca519e600b1ffd58c8783c6a9a56e98b43914a08c32360c47d276b4f",
+        "background_mode": "stroke_erase",
+        "erased_ink_pixels": 17781,
+        "inpaint": "none",
+        "font_size": 44,
+        "font_weight": 760,
+        "lines": [
+          "要不是",
+          "HOBO 出品"
+        ],
+        "angle": 0.0,
+        "italic": 0.12,
+        "tracking": 0.0,
+        "polarity": "light",
+        "ink_rgb": [
+          216,
+          221,
+          220
+        ],
+        "background_rgb": [
+          0,
+          0,
+          0
+        ],
+        "text_rgba": [
+          245,
+          240,
+          230,
+          255
+        ],
+        "stroke_width": 2,
+        "stroke_rgba": [
+          15,
+          14,
+          12,
+          255
+        ],
+        "outline_detected": false,
+        "halo": {
+          "alpha": 0.12,
+          "radius": 2.64
+        },
+        "blend": "texture",
+        "texture_strength": 0.8,
+        "align": "original",
+        "flip": "none",
+        "arc": null,
+        "warnings": []
+      },
+      "cleanup_style": {
+        "erase_inks": [
+          [
+            239,
+            239,
+            239
+          ],
+          [
+            233,
+            27,
+            53
+          ],
+          [
+            23,
+            25,
+            15
+          ]
+        ],
+        "ink_tolerance": 28,
+        "erase_padding": 3,
+        "inpaint": "lama",
+        "inpaint_margin": 24,
+        "erase_clip": "Work/image-clean-clip-13.png",
+        "erase_clip_sha256": "b66426f1ca519e600b1ffd58c8783c6a9a56e98b43914a08c32360c47d276b4f"
+      },
+      "drawing_style": {
+        "erase_inks": [
+          [
+            239,
+            239,
+            239
+          ],
+          [
+            233,
+            27,
+            53
+          ],
+          [
+            23,
+            25,
+            15
+          ]
+        ],
+        "ink_tolerance": 28,
+        "erase_padding": 3,
+        "inpaint": "lama",
+        "inpaint_margin": 24,
+        "erase_clip": "Work/image-clean-clip-13.png",
+        "erase_clip_sha256": "b66426f1ca519e600b1ffd58c8783c6a9a56e98b43914a08c32360c47d276b4f",
+        "font": "D:\\StaticHanHua\\Tools\\Fonts\\NotoSC\\NotoSansSC-variable.ttf",
+        "text_rgba": [
+          245,
+          240,
+          230,
+          255
+        ],
+        "font_weight": 760,
+        "angle": 0,
+        "italic": 0.12,
+        "stroke_width": 2,
+        "stroke_rgba": [
+          15,
+          14,
+          12,
+          255
+        ]
+      }
+    },
+    {
+      "image_id": "edc80ec54a0eb157a47a2a7d658dc2c7d6be4c3ea8d3e9ab1f83cb8b779926ce",
+      "box": [
+        15.36,
+        559.104,
+        665.6,
+        796.672
+      ],
+      "text": "对你的\nMOBO\n可没好处",
+      "csv_row": 18,
+      "sources": [
+        {
+          "path": "sharedassets1.assets__66__HoboRoboPoster01.png",
+          "file_sha256": "556c03a383218213830173fb76c7f5c4a06e04093bfdfbd2fe3327c0fbcd7eb0",
+          "image_id": "edc80ec54a0eb157a47a2a7d658dc2c7d6be4c3ea8d3e9ab1f83cb8b779926ce",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "file": "sharedassets1.assets",
+            "id": 66,
+            "type": "Texture2D",
+            "name": "HoboRoboPoster01",
+            "image": "sharedassets1.assets__66__HoboRoboPoster01.png",
+            "size": [
+              1024,
+              1024
+            ]
+          }
+        }
+      ],
+      "mask_rgba": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "text_rgba": [
+        217,
+        221,
+        220,
+        255
+      ],
+      "rendering": {
+        "look": "matched",
+        "font": "NotoSansSC-variable.ttf",
+        "erase_clip_sha256": "b66426f1ca519e600b1ffd58c8783c6a9a56e98b43914a08c32360c47d276b4f",
+        "background_mode": "stroke_erase",
+        "erased_ink_pixels": 39144,
+        "inpaint": "none",
+        "font_size": 60,
+        "font_weight": 760,
+        "lines": [
+          "对你的",
+          "MOBO",
+          "可没好处"
+        ],
+        "angle": 0.0,
+        "italic": 0.12,
+        "tracking": 0.0,
+        "polarity": "light",
+        "ink_rgb": [
+          217,
+          221,
+          220
+        ],
+        "background_rgb": [
+          0,
+          1,
+          0
+        ],
+        "text_rgba": [
+          245,
+          240,
+          230,
+          255
+        ],
+        "stroke_width": 2,
+        "stroke_rgba": [
+          15,
+          14,
+          12,
+          255
+        ],
+        "outline_detected": false,
+        "halo": {
+          "alpha": 0.12,
+          "radius": 3.6
+        },
+        "blend": "texture",
+        "texture_strength": 0.8,
+        "align": "original",
+        "flip": "none",
+        "arc": null,
+        "warnings": [
+          "auto ink picked [217, 221, 220]; rival stroke color [220, 186, 33]: if the wrong strokes were erased set ink to [220, 186, 33]"
+        ]
+      },
+      "cleanup_style": {
+        "erase_inks": [
+          [
+            239,
+            239,
+            239
+          ],
+          [
+            233,
+            27,
+            53
+          ],
+          [
+            23,
+            25,
+            15
+          ]
+        ],
+        "ink_tolerance": 28,
+        "erase_padding": 3,
+        "inpaint": "lama",
+        "inpaint_margin": 24,
+        "erase_clip": "Work/image-clean-clip-13.png",
+        "erase_clip_sha256": "b66426f1ca519e600b1ffd58c8783c6a9a56e98b43914a08c32360c47d276b4f"
+      },
+      "drawing_style": {
+        "erase_inks": [
+          [
+            239,
+            239,
+            239
+          ],
+          [
+            233,
+            27,
+            53
+          ],
+          [
+            23,
+            25,
+            15
+          ]
+        ],
+        "ink_tolerance": 28,
+        "erase_padding": 3,
+        "inpaint": "lama",
+        "inpaint_margin": 24,
+        "erase_clip": "Work/image-clean-clip-13.png",
+        "erase_clip_sha256": "b66426f1ca519e600b1ffd58c8783c6a9a56e98b43914a08c32360c47d276b4f",
+        "font": "D:\\StaticHanHua\\Tools\\Fonts\\NotoSC\\NotoSansSC-variable.ttf",
+        "text_rgba": [
+          245,
+          240,
+          230,
+          255
+        ],
+        "font_weight": 760,
+        "angle": 0,
+        "italic": 0.12,
+        "stroke_width": 2,
+        "stroke_rgba": [
+          15,
+          14,
+          12,
+          255
+        ]
+      }
+    }
+  ],
+  "inputs": [
+    {
+      "patch": "Work/image-draw-v2",
+      "manifest_sha256": "25448aacb54328f1d9d67e967aa3265c78654003065310f7f3ab9b5eea320e17",
+      "qa_snapshot": "6bda51f107e183a0f0861df53ea2c92e0a5096de75e62d46870275a672972d12",
+      "ids": [
+        "059be06fa135553c796caf8c4bdb9ca651032e8c9441cca7d4acf6dc31a02cc3",
+        "0668e3d1f7174f6a38f67710ec2f2ee8bc446dfa37c5cb1e20609dd85aeaae27",
+        "25d26f90bd14ffe9cb93b59dbcbffce6dfed11e4b5800fc9e0e3763bcab90a32",
+        "53038a2da1cd024a23319994936e40d3e449d511f511d9881ec6455df34f4ce7",
+        "87e3dbb54ad065a136073c7fb10b317fbf9a831e5e546937c7d2dd9976404f04"
+      ]
+    },
+    {
+      "patch": "Work/image-draw-v3",
+      "manifest_sha256": "614f32c618eebe7f2c496da2f7ff75b6f6829978e4f188c685bd571788dd1b81",
+      "qa_snapshot": "626ee661b8ec2f4553a09c6ebffe80964005fe333a194fef9be143cf5ae6f972",
+      "ids": [
+        "2afdd25ff45e94d2b75f2fde019b223b3b0a9a7544b7513c7b794409c9189665",
+        "8f7104a867c0ef96106faed8a8eb43a4c0f0be5388d61b06a9751f4bb641fc67",
+        "9ce370cd495711311adca41289dac1150c34131259f3de8629894b4f1a99be7e",
+        "ad94701bccae002669aacdebaadfa6ed94c180f612c72d32c39fb7cc12a7b3df",
+        "edc80ec54a0eb157a47a2a7d658dc2c7d6be4c3ea8d3e9ab1f83cb8b779926ce"
+      ]
+    }
+  ],
+  "plan_sha256": "682a320828f5666cf07405c4e660a65703140c3fc84281b81b620284f813b4fd",
+  "translation_csv": "out-of-shapes_images_text_translated.csv",
+  "translation_csv_sha256": "85ab95359473d8a320472bf5f5cfd0816ca1a7cccea9c7f069c66bd0d3ed3b6b",
+  "visual_review": {
+    "status": "static_pass",
+    "scope": "explicit_collected_ids_only"
+  },
+  "game_check": "pending_user_test",
+  "note": "Partial verified payload; remaining project images are not approved by this manifest."
+}

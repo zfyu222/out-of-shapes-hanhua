@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "source_sha256": "6c23b65bf1b0147f04040aa43e3463248b2fe3a52b031df6749f20d964b27706",
+  "records": [
+    {
+      "ordinal": 1,
+      "resource": "level2#21818/MessageText",
+      "source_sha256": "f138a02add1be47597b8731401e38422e7f49673fed399321394883cf78e7031"
+    },
+    {
+      "ordinal": 2,
+      "resource": "level20#21700/MessageText",
+      "source_sha256": "f138a02add1be47597b8731401e38422e7f49673fed399321394883cf78e7031"
+    }
+  ]
+}

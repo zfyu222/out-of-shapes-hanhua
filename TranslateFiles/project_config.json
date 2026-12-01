@@ -1,0 +1,16 @@
+{
+  "workflow": "custom",
+  "backend": "api",
+  "escalation_backend": "api",
+  "source_language": "English",
+  "target_language": "Simplified Chinese",
+  "style": "对白自然口语化，保留机器人职场讽刺、冷幽默和官腔的反差。角色形状称呼译名须统一，编号原样保留。界面标签短而清楚；属性检定提示和方括号内的可读动作/结果译为中文，保持原有方括号与数值。保留按键、姓名署名、用户名、第三方素材名、代码和变量。中文量词、语气和文字双关以场景为准。游戏名暂按原名处理。",
+  "placeholder_family_overrides": {
+    "square_bracket": "\\[(?:var=[?A-Za-z0-9_]+|E|Q|J|LMB|RMB|WASD|SHIFT|SPACEBAR|TAB|ESC|F[0-9]+)\\]"
+  },
+  "exclusions": [
+    {"regex": "\\[var=[A-Za-z0-9_]+\\]", "info": "Pixel Crushers 运行时变量"},
+    {"regex": "\\[(?:E|Q|J|LMB|RMB|WASD|SHIFT|SPACEBAR|TAB|ESC|F[0-9]+)\\]", "info": "键鼠输入提示"},
+    {"regex": "\\b[A-Z](?:-|_)[A-Z]?[0-9]{4}\\b", "info": "机器人编号"}
+  ]
+}

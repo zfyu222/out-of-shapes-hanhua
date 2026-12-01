@@ -1,0 +1,2 @@
+# The workflow validates the original bytes, including CSV line endings.
+*.csv -text
