@@ -20,8 +20,30 @@
             $previousOptions = $env:XDELTA
             try {
                 $env:XDELTA = $null
-                & $decoder -d -D -R -s $source $delta $result
-                if ($LASTEXITCODE -ne 0 -or (Digest $result) -ne $file.sha256) {
+                if ($file.codec -eq 'unityfs-stream') {
+                    foreach ($name in @('ReleaseBundleCodec.cs', 'bundle-prefix.bin', 'lz4-local.dll')) {
+                        if ((Digest (Within $PSScriptRoot $name)) -ne $config.codec_sha256.$name) {
+                            throw 'UnityFS 重建工具不完整，请重新解压。'
+                        }
+                    }
+                    Add-Type -Path (Within $PSScriptRoot 'ReleaseBundleCodec.cs')
+                    $native = Within $PSScriptRoot 'lz4-local.dll'
+                    $prefix = Within $PSScriptRoot 'bundle-prefix.bin'
+                    $originalRaw = Within $deltaStage 'original.raw'
+                    $updatedRaw = Within $deltaStage 'updated.raw'
+                    [ReleaseBundleCodec]::Extract($source, $originalRaw, $native)
+                    & $decoder -d -D -R -s $originalRaw $delta $updatedRaw
+                    if ($LASTEXITCODE -ne 0) { throw 'UnityFS 差分重建失败。' }
+                    [IO.File]::Delete($originalRaw)
+                    [ReleaseBundleCodec]::Assemble($prefix, $updatedRaw, $result, $native)
+                    [IO.File]::Delete($updatedRaw)
+                } elseif ($file.codec -eq 'file') {
+                    & $decoder -d -D -R -s $source $delta $result
+                    if ($LASTEXITCODE -ne 0) { throw '字体资源重建失败。' }
+                } else {
+                    throw '补丁载荷格式未知。'
+                }
+                if ((Digest $result) -ne $file.sha256) {
                     throw ('游戏资源重建失败：' + $file.path)
                 }
             } finally { $env:XDELTA = $previousOptions }

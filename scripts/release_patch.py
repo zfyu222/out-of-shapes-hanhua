@@ -20,7 +20,7 @@ VERSION = "Steam Build 5116474"
 PLATFORM = "Windows（64 位）"
 ARCHIVE = "失形_子非鱼汉化1.0.zip"
 DISTRIBUTION = {
-    "Out of Shapes_Data/data.unity3d": "data.unity3d.vcdiff",
+    "Out of Shapes_Data/data.unity3d": "bundle-stream.vcdiff",
     "Out of Shapes_Data/Resources/unity default resources": "unity-font.vcdiff",
 }
 
@@ -59,6 +59,8 @@ def player_installer():
             foreach ($file in $manifest.files) {
                 [IO.File]::Delete((Within $deltaStage ($file.id + '.bin')))
             }
+            [IO.File]::Delete((Within $deltaStage 'original.raw'))
+            [IO.File]::Delete((Within $deltaStage 'updated.raw'))
             [IO.Directory]::Delete($deltaStage)
         }
     } finally { if ($lock) { $lock.Dispose() } }
@@ -87,23 +89,32 @@ def stage(output, trial, inputs, decoder):
         delta = "汉化文件/" + filename
         staged = output / delta
         shutil.copyfile(inputs / filename, staged)
-        rows.append(dict(id=str(index), path=target, sha256=checksums["updated"],
+        codec = "unityfs-stream" if relative == "data.unity3d" else "file"
+        rows.append(dict(id=str(index), path=target, sha256=checksums["updated"], codec=codec,
             source_sha256=checksums["original"], archive_path=delta, archive_sha256=sha(staged),
             size=staged.stat().st_size))
     manifest = output / "PATCH_MANIFEST.json"
     dump_json(manifest, dict(archive=ARCHIVE, version="1.0", game_version=VERSION,
         platform=PLATFORM, install_mode="vcdiff", files=rows))
+    codec_files = {
+        "ReleaseBundleCodec.cs": Path(__file__).with_name("ReleaseBundleCodec.cs"),
+        **{name: inputs / name for name in ("bundle-prefix.bin", "lz4-local.dll")},
+    }
+    for name, source in codec_files.items():
+        shutil.copyfile(source, helpers / name)
     config = dict(exe=GAME_EXE, exe_sha256=sha(PROJECT / "Game" / GAME_EXE), steam_app_id=1308240,
         strict_original_hashes=True, legacy=[], preserve_on_retire=[], decoder_sha256=DECODER_SHA,
+        codec_sha256={name: sha(helpers / name) for name in codec_files},
         manifest_sha256=sha(manifest), originals=[dict(path=row["path"], sha256=row["source_sha256"])
                                                  for row in rows])
     dump_json(helpers / "config.json", config)
     (helpers / "patch.ps1").write_text(player_installer(), encoding="utf-8-sig")
     shutil.copyfile(decoder, helpers / "xdelta3.exe")
-    for name in ("xdelta-LICENSE.txt", "NotoSansSC-OFL.txt"):
+    for name in ("xdelta-LICENSE.txt", "NotoSansSC-OFL.txt", "LZ4-LICENSE.txt"):
         shutil.copyfile(inputs / name, helpers / name)
     (helpers / "xdelta-NOTICE.txt").write_text(
-        "Xdelta 3.2.2 — https://github.com/jmacd/xdelta/releases/tag/v3.2.2\n", encoding="utf-8")
+        "Xdelta 3.2.2 — https://github.com/jmacd/xdelta/releases/tag/v3.2.2\n"
+        "LZ4 1.9.4 — https://github.com/lz4/lz4/tree/v1.9.4/lib\n", encoding="utf-8")
     for label, action in (("安装汉化", "install"), ("卸载汉化", "uninstall")):
         (output / (label + ".cmd")).write_text('@echo off\nchcp 65001 >nul\n'
             'powershell.exe -NoProfile -ExecutionPolicy Bypass -File "%~dp0汉化工具\\patch.ps1"'
@@ -111,12 +122,16 @@ def stage(output, trial, inputs, decoder):
             encoding="utf-8", newline="\r\n")
 
 
-def archive(stage_dir, links_path, release_date, output):
+def archive(stage_dir, replay_path, links_path, release_date, output):
     links = read_json(links_path)
     for key in ("download_url", "share_name", "mirror_url", "feedback_name", "feedback_url"):
         if not links.get(key):
             raise ValueError(f"Missing game-specific release configuration: {key}")
     manifest = read_json(stage_dir / "PATCH_MANIFEST.json")
+    replay = read_json(replay_path)
+    if (replay["status"] != "passed" or replay["files"] != manifest["files"]
+            or replay["manifest_sha256"] != sha(stage_dir / "PATCH_MANIFEST.json")):
+        raise ValueError("The staged installer must pass an isolated installation replay")
     sys.path.insert(0, str(WORKSPACE / "Tools/localization"))
     from translation_workflow import Workflow
     expected = {(row["path"], row["sha256"]) for row in manifest["files"]}
@@ -171,6 +186,7 @@ if __name__ == "__main__":
         prepare.add_argument(arg, type=Path)
     finish = commands.add_parser("archive")
     finish.add_argument("stage", type=Path)
+    finish.add_argument("replay", type=Path)
     finish.add_argument("links", type=Path)
     finish.add_argument("release_date")
     finish.add_argument("output", type=Path)
@@ -178,4 +194,4 @@ if __name__ == "__main__":
     if options.command == "stage":
         stage(options.output, options.trial, options.inputs, options.decoder)
     else:
-        archive(options.stage, options.links, options.release_date, options.output)
+        archive(options.stage, options.replay, options.links, options.release_date, options.output)

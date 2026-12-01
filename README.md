@@ -65,7 +65,7 @@
 ## 对外发布
 
 - 《失形》简体中文汉化 1.0 面向 Windows 64 位 Steam Build 5116474，继续使用原版启动入口。[GitHub Releases](https://github.com/zfyu222/out-of-shapes-hanhua/releases/)
-- `失形_子非鱼汉化1.0.zip` 安装时从玩家本机的原版资源重建中文资源。差分载荷对应 `Out of Shapes_Data/data.unity3d` 和 `Out of Shapes_Data/Resources/unity default resources`。
+- `失形_子非鱼汉化1.0.zip` 用玩家本机的原版资源重建中文资源。UnityFS 在解压后的数据流上应用 VCDIFF，再用 LZ4 1.9.4 重新封装。字体资源直接应用文件差分。两份文件重建后均核对完整 SHA-256。首次安装估算需要约 15 GB 临时空间。
 - [汉化封面](Dispatch/Artwork/title.png) · [素材来源](Dispatch/Artwork/source.md)
 
 ## 开发与校验
@@ -77,6 +77,7 @@
 - 用 [UnityFS 解包](scripts/unpack_bundle.py)把 `Game/Out of Shapes_Data/data.unity3d` 解到新目录 `Work/unityfs`。运行 `python scripts/inspect_assets.py text Work/text-final` 生成文本资源清单。原文 CSV 如需重新生成，在工作副本中先暂移对应 .mapping.json，再运行 [常规提取](scripts/extract_text.py)（参数 `Work/text-final/records.json`）及[电子牌提取](scripts/extract_led_text.py)。比较重新提取的映射与公开版本，按离线校验的报告哈希确认原文字节。
 - 使用 [回填入口](scripts/build_patch.py) `python scripts/build_patch.py Work/build Work/image-verified` 构建。贴图载荷目录需要与[已验收的纹理清单](ImageText/test-01-image-manifest.json)相符的本地图像和清单文件。公开工程仅提供区域及资源定位，需用玩家自有资源重建贴图，或从发行差分重建已发布的完整游戏资源。有关图片导出和处理入口见上文。
 - [差分发布入口](scripts/release_patch.py)读取完成的本机回填载荷，安装事务使用[差分重建片段](scripts/release_materialize.ps1)和工作区共用玩家脚本。[隔离安装回放](scripts/verify_release_install.py)使用合法安装的原始资源验证写入和恢复。
+- 生成发布差分时，用 [UnityFS 数据流导出](scripts/release_bundle_raw.py)分别导出原版和汉化版，再以 [Xdelta 3.2.2](https://github.com/jmacd/xdelta/releases/tag/v3.2.2) 生成差分。对汉化版导出时同时保存 `--prefix bundle-prefix.bin`。从 [LZ4 1.9.4](https://github.com/lz4/lz4/tree/v1.9.4/lib) 构建 Windows x64 的 `lz4-local.dll`，与 [重建代码](scripts/ReleaseBundleCodec.cs)配合。
 
 ## 版本记录
 - 2026-11-28 - 初始化汉化项目工作区（start-translate skill）
