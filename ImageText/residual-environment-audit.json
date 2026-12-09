@@ -1,0 +1,195 @@
+{
+  "steam_build": 5116474,
+  "installed": {
+    "data.unity3d": {
+      "original": "e54a4031b8a36b62ac346013da3a4bec28c674df7bb63142b9d0a1cf38fe8f2e",
+      "updated": "3acc0c2254c594f8bec2516d06d4e7fc5796fde4a4cc26369395da14593c4df6"
+    },
+    "Resources/unity default resources": {
+      "original": "f348b2b674240eacc68ea6e188f9f561b5aeae2ac716b76cafa48e3c29e1ea99",
+      "updated": "18417d14eef43ad188b114819ffc737458ac620903fc19c129dc64f0f3cbd3e5"
+    }
+  },
+  "in_game_test": "not_run",
+  "bundle_members": 2074,
+  "modified_objects": {
+    "sharedassets10.assets": [
+      376
+    ],
+    "sharedassets11.assets": [
+      21
+    ],
+    "sharedassets12.assets": [
+      119,
+      132
+    ],
+    "sharedassets14.assets": [
+      68
+    ],
+    "sharedassets15.assets": [
+      27,
+      31
+    ],
+    "sharedassets19.assets": [
+      264,
+      286,
+      305
+    ],
+    "sharedassets4.assets": [
+      23
+    ],
+    "sharedassets5.assets": [
+      85,
+      87,
+      99,
+      100,
+      107
+    ],
+    "sharedassets8.assets": [
+      104
+    ]
+  },
+  "texture_checks": [
+    {
+      "member": "sharedassets8.assets",
+      "id": 104,
+      "texture": "ControlPanel_basecolor",
+      "sha256": "67593af115f288cb478d0d35c0ac27fc279bbf643f873c30bb42093b8d3b4a49",
+      "placements": 10,
+      "image_id": "0393694dfe7a75fd1fe6222bd4f17bd453aa1fb501b4a4c3c2985419b0a0f61f"
+    },
+    {
+      "member": "sharedassets19.assets",
+      "id": 286,
+      "texture": "posters shop 2",
+      "sha256": "ddcf462f0a88aa8e5be77ec7b30cdbddc90a2d2ff237eab752a19031aee5e32b",
+      "placements": 2,
+      "image_id": "1762f9c709f8b0a4757f58b1d909e4ad45a8a3a8e70c1541d2e5d8ebd10374a9"
+    },
+    {
+      "member": "sharedassets19.assets",
+      "id": 305,
+      "texture": "posters",
+      "sha256": "cda0b5b969978359db1c64a269491344de8971559f5a72fbdc02a8afe271f5b2",
+      "placements": 22,
+      "image_id": "2c103873305291937a1dfb09636b12bf94b41af37d8e1c5de81015a3199e726a"
+    },
+    {
+      "member": "sharedassets4.assets",
+      "id": 23,
+      "texture": "poster_albedo2_CUSTOM",
+      "sha256": "8b42db3a64512356ddac8a92d3b6ff74cc27cfb7d02efcc692f6a0bcf8a99322",
+      "placements": 2,
+      "image_id": "3498b3b45200ea39401b91e8fa3509dc591333de3b9866b4495b21545bb8961a"
+    },
+    {
+      "member": "sharedassets10.assets",
+      "id": 376,
+      "texture": "PosterMockup01",
+      "sha256": "d1604deec4f5903ea768551ee19e5266b9f98b53a880f6ffd2208c04cd088ea0",
+      "placements": 7,
+      "image_id": "37ddf7cf790720b4a207f9708d19bacd9f4f5e809412fe2788bbbf56b9414508"
+    },
+    {
+      "member": "sharedassets14.assets",
+      "id": 68,
+      "texture": "Labels_basecolor",
+      "sha256": "384cddf110f13f32eb1fa5e15ebc9c59ba883e827a9081ec1ed3361ae712cb64",
+      "placements": 13,
+      "image_id": "4a593f5df788cefd492bac53e732019c23903cd13abd96fe8c7f46af14e4b81a"
+    },
+    {
+      "member": "sharedassets12.assets",
+      "id": 119,
+      "texture": "computerholo",
+      "sha256": "03b4e34ff6224f50851dbb7783e37a15fd0de67a79d725649aa1eb64f4cd1195",
+      "placements": 2,
+      "image_id": "a76b54dc6ffc74198869af809fdf2135185bb9b47045a65be7424628de4232fb"
+    },
+    {
+      "member": "sharedassets12.assets",
+      "id": 132,
+      "texture": "computer_data",
+      "sha256": "7cc0ac210141a2f04c8988a6c881d45ecc4d1a5488b2c23883e1140bdc3beae9",
+      "placements": 1,
+      "image_id": "ccfc677459165d836cbec066305658d362b2993be1d30b850d5213f4b1924c00"
+    },
+    {
+      "member": "sharedassets19.assets",
+      "id": 264,
+      "texture": "posters shop",
+      "sha256": "118be11be553f38adb7eacbef8611baedad596ea7913732fb3a63cf367284147",
+      "placements": 13,
+      "image_id": "dc9d8069d8fd6fcfdc8e0aff6a146af82190be21ff5810fab45e084fb53ac6a6"
+    },
+    {
+      "member": "sharedassets15.assets",
+      "id": 31,
+      "texture": "neonsigns_Albedo",
+      "sha256": "f74b3da2a4502ad2fef22ccab79a2bb5cd376b0815b1946ec868089bde8e4a86",
+      "placements": 2,
+      "image_id": "f271054d16176a304bb8385cac8488ba95ac1794d7c35971036feeaf4fc3e4b7"
+    },
+    {
+      "member": "sharedassets5.assets",
+      "id": 107,
+      "texture": "PosterMockup07",
+      "sha256": "909bc4489d1fa3758388e65310b549973a32854ece7313d2cf7b649ce1739563",
+      "placements": 4,
+      "image_id": "0072b5812b96bcc63622ef31dd052063ba2e87872443ca93278f11447b88a977"
+    },
+    {
+      "member": "sharedassets11.assets",
+      "id": 21,
+      "texture": "PosterMockup06",
+      "sha256": "2440f4b317581fcd803977d30bc33f4d37f60987ab38c2d498236429a8551fa4",
+      "placements": 1,
+      "image_id": "5a1e1191684f1705629962f1935c03852a35c3255152b8ef74e038ef508a9df7"
+    },
+    {
+      "member": "sharedassets5.assets",
+      "id": 87,
+      "texture": "PosterMockup04",
+      "sha256": "dd699d027f2a5692e36c37f38dcd65b532a7f9bb23934b6b377ae212e7a62ead",
+      "placements": 5,
+      "image_id": "838f25491345252af2928127b04e4bda74750cab935e8950d2fccc1c93b6c10d"
+    },
+    {
+      "member": "sharedassets5.assets",
+      "id": 85,
+      "texture": "PosterMockup02",
+      "sha256": "658aaa4ae38458b0ad20a3536420ede00e9db8d83022b7780b807c1e6e50b74e",
+      "placements": 18,
+      "image_id": "d4c133ec60439d0947a67fd5b6412694cce761155ff3c0bd9ecd37aa35c9e118"
+    },
+    {
+      "member": "sharedassets5.assets",
+      "id": 100,
+      "texture": "PosterMockup10",
+      "sha256": "18909d3c188bb7f0049448ffdee1e24af3f20c25ce59bf2004aef1d40a7038a5",
+      "placements": 4,
+      "image_id": "e8479bae503f7fd0f0edaabcca574107af84853de423d4abf15dded9694c51a1"
+    },
+    {
+      "member": "sharedassets5.assets",
+      "id": 99,
+      "texture": "PosterMockup03",
+      "sha256": "6831ee264b550d78b93c4204ae133c5a8570adb8812465468be00b6e33aa0470",
+      "placements": 7,
+      "image_id": "edaca2ad5a63b14581f1920190812558472b8e3c2e2ac5d94419ce1b49c7c5d5"
+    }
+  ],
+  "companion_texture_checks": [
+    {
+      "file": "sharedassets15.assets",
+      "id": 27,
+      "image_id": "f271054d16176a304bb8385cac8488ba95ac1794d7c35971036feeaf4fc3e4b7",
+      "albedo_sha256": "f74b3da2a4502ad2fef22ccab79a2bb5cd376b0815b1946ec868089bde8e4a86",
+      "source_sha256": "7caf0975850284c54f4602a555741ea619f1806fb978e6ef46892d10f26d51de",
+      "path": "sharedassets15.assets-27.png",
+      "sha256": "5bde44a06dfbe560170b3b328f748461d52d095017a3d58d757fe43a204280b9",
+      "method": "surface"
+    }
+  ],
+  "regions": 113
+}

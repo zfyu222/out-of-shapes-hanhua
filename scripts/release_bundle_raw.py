@@ -7,7 +7,33 @@ import struct
 import lz4.block
 
 
-def extract(source, raw, prefix=None):
+def literal_free_recipe(block):
+    """Keep LZ4 tokens and offsets, replacing literal bytes with zeros."""
+    recipe = bytearray(block)
+    pos = 0
+    while pos < len(block):
+        token = block[pos]
+        pos += 1
+        literals = token >> 4
+        if literals == 15:
+            while block[pos] == 255:
+                literals += 255
+                pos += 1
+            literals += block[pos]
+            pos += 1
+        recipe[pos:pos + literals] = bytes(literals)
+        pos += literals
+        if pos == len(block):
+            break
+        pos += 2
+        if token & 15 == 15:
+            while block[pos] == 255:
+                pos += 1
+            pos += 1
+    return recipe
+
+
+def extract(source, raw, prefix=None, tail_recipe=None):
     with source.open("rb") as stream, raw.open("xb") as result:
         header = bytearray()
         while not header.endswith(b"2019.2.21f1\0"):
@@ -27,6 +53,8 @@ def extract(source, raw, prefix=None):
             plain, packed, codec = struct.unpack_from(">IIH", decoded, 20 + i * 10)
             block = stream.read(packed)
             if codec & 0x3F in (2, 3):
+                if tail_recipe and i == count - 1 and plain < 128 * 1024:
+                    tail_recipe.write_bytes(literal_free_recipe(block))
                 block = lz4.block.decompress(block, uncompressed_size=plain)
             elif codec & 0x3F != 0:
                 raise ValueError(f"Unsupported block compression: {codec}")
@@ -42,5 +70,6 @@ if __name__ == "__main__":
     parser.add_argument("archive", type=Path)
     parser.add_argument("raw", type=Path)
     parser.add_argument("--prefix", type=Path)
+    parser.add_argument("--tail-recipe", type=Path)
     args = parser.parse_args()
-    extract(args.archive, args.raw, args.prefix)
+    extract(args.archive, args.raw, args.prefix, args.tail_recipe)

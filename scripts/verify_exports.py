@@ -39,3 +39,8 @@ if __name__ == "__main__":
            "TranslateFiles/image-text/TranslateFiles/reports/final_validation.json")
     verify("TranslateFiles/led-text", "out-of-shapes_led_text",
            "TranslateFiles/led-text/TranslateFiles/reports/final_validation.json")
+    for name in ("wetfloor", "followup-signs", "street-signs", "office-posters", "environment-final",
+                 "factory-signs", "factory-posters"):
+        data = f"TranslateFiles/{name}"
+        stem = name.replace("-", "_") + "_images_text"
+        verify(data, stem, f"{data}/TranslateFiles/reports/final_validation.json")

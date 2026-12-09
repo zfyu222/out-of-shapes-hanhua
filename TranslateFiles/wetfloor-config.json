@@ -1,0 +1,9 @@
+{
+  "source_language": "English",
+  "escalation_backend": "api",
+  "game_background": "《失形》是一款在机器人工厂中游玩的游戏。这批文字来自可见的防滑警示牌。",
+  "backend": "api",
+  "workflow": "custom",
+  "style": "游戏里黄色折叠警示牌。CAUTION 在滑倒图标上方，为简洁的警告提示，优先用「注意」。WET FLOOR 在图标下方，表示地面湿滑，优先用「小心地滑」或「地面湿滑」。保持醒目、自然和短。",
+  "target_language": "Simplified Chinese"
+}

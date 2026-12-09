@@ -1,0 +1,787 @@
+{
+  "schema": 1,
+  "stage": "final",
+  "mode": "texture",
+  "look": "matched",
+  "status": "ready_for_engine_adapter",
+  "installed": false,
+  "files": [
+    {
+      "image_id": "942dc6b30d0dad9eae0be296a621a5ea621324eab910821b26f54adf94e8644e",
+      "path": "images/942dc6b30d0dad9eae0be296a621a5ea621324eab910821b26f54adf94e8644e.png",
+      "sha256": "4ab849605d43f887126df56614ac5c0fef98627131bb9e0db62bcd415e22ccb9",
+      "visual_evidence": {
+        "snapshot_hash": "fe23d5d822e4c7f44d3dfa6db0960f00bbcd9db557718313ce999f1e268d3752",
+        "qa": "Work\\followup-cluster-final-v2",
+        "decision": {
+          "reason": "Cluster is intact on one line with clear Chinese lettering. The blue frame, helix, green corners and gear remain visible and no English ghost or clipping is visible.",
+          "decision": "pass",
+          "issues": []
+        }
+      }
+    },
+    {
+      "image_id": "d00feba850b0f9f1991f49e2025c68efbc58f73d1989f68866c9afc9de0f5760",
+      "path": "images/d00feba850b0f9f1991f49e2025c68efbc58f73d1989f68866c9afc9de0f5760.png",
+      "sha256": "08e608c0776c785131d1b84f09f9b793ca1345a2db5614eb2506760bd109f0ae",
+      "visual_evidence": {
+        "snapshot_hash": "fdd244a88fd568490496c5314769c8bef04150bf00b02fa4085a139ff680df78",
+        "qa": "Work\\followup-danger-final",
+        "decision": {
+          "issues": [],
+          "decision": "pass",
+          "reason": "At native size 危险, 禁止进入 and 仅限授权人员 are crisp and centered with all strokes intact. No readable English outline or damage to the lettering badge, weathering, border or screws."
+        }
+      }
+    }
+  ],
+  "entries": [
+    {
+      "image_id": "942dc6b30d0dad9eae0be296a621a5ea621324eab910821b26f54adf94e8644e",
+      "box": [
+        763.3455,
+        312.7855,
+        1657.0182,
+        677.7018
+      ],
+      "text": "Cluster实验室",
+      "csv_row": 1,
+      "sources": [
+        {
+          "path": "sharedassets2.assets__230__ClusterLabSign.png",
+          "file_sha256": "bcfc258bad5d86db09450f50a5244e9acb34b3b5bf3531a42501413866443ebb",
+          "image_id": "942dc6b30d0dad9eae0be296a621a5ea621324eab910821b26f54adf94e8644e",
+          "width": 2048,
+          "height": 2048,
+          "provenance": {
+            "file": "sharedassets2.assets",
+            "id": 230,
+            "type": "Texture2D",
+            "name": "ClusterLabSign",
+            "image": "sharedassets2.assets__230__ClusterLabSign.png",
+            "size": [
+              2048,
+              2048
+            ]
+          }
+        }
+      ],
+      "mask_rgba": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "text_rgba": [
+        55,
+        250,
+        38,
+        255
+      ],
+      "rendering": {
+        "look": "matched",
+        "font": "NotoSansSC-variable.ttf",
+        "erase_mask_sha256": "b29fc1c4e8e5d63244caea7a70be293b984efc74bfbd4d1a9277b70e2cc1a107",
+        "background_mode": "stroke_erase",
+        "erased_ink_pixels": 147771,
+        "inpaint": "none",
+        "font_size": 115,
+        "font_weight": 850,
+        "lines": [
+          "Cluster实验室"
+        ],
+        "angle": 0.0,
+        "italic": 0,
+        "tracking": 0.0,
+        "polarity": "light",
+        "ink_rgb": [
+          78,
+          255,
+          0
+        ],
+        "background_rgb": [
+          8,
+          17,
+          27
+        ],
+        "text_rgba": [
+          55,
+          250,
+          38,
+          255
+        ],
+        "stroke_width": 3,
+        "stroke_rgba": [
+          27,
+          139,
+          222,
+          255
+        ],
+        "outline_detected": false,
+        "halo": {
+          "alpha": 0,
+          "radius": 6.9
+        },
+        "blend": "texture",
+        "texture_strength": 0.8,
+        "align": "center",
+        "flip": "none",
+        "arc": null,
+        "warnings": []
+      },
+      "cleanup_style": {
+        "font_weight": 850,
+        "align": "center",
+        "angle": 0,
+        "harmonize": false,
+        "clear_transparent_bg": false,
+        "erase_outline": false,
+        "halo": {
+          "alpha": 0
+        },
+        "ink": "light",
+        "inpaint": "flat",
+        "erase_padding": 3,
+        "text_rgba": [
+          55,
+          250,
+          38,
+          255
+        ],
+        "stroke_width": 3,
+        "stroke_rgba": [
+          27,
+          139,
+          222,
+          255
+        ],
+        "erase_mask": "Work\\followup-image\\masks\\1.png",
+        "erase_mask_sha256": "b29fc1c4e8e5d63244caea7a70be293b984efc74bfbd4d1a9277b70e2cc1a107",
+        "flat_rgba": [
+          8,
+          17,
+          27,
+          255
+        ]
+      },
+      "drawing_style": {
+        "font_weight": 850,
+        "align": "center",
+        "angle": 0,
+        "harmonize": false,
+        "clear_transparent_bg": false,
+        "erase_outline": false,
+        "halo": {
+          "alpha": 0
+        },
+        "ink": "light",
+        "inpaint": "flat",
+        "erase_padding": 3,
+        "text_rgba": [
+          55,
+          250,
+          38,
+          255
+        ],
+        "stroke_width": 3,
+        "stroke_rgba": [
+          27,
+          139,
+          222,
+          255
+        ],
+        "erase_mask": "Work\\followup-image\\masks\\1.png",
+        "erase_mask_sha256": "b29fc1c4e8e5d63244caea7a70be293b984efc74bfbd4d1a9277b70e2cc1a107",
+        "flat_rgba": [
+          8,
+          17,
+          27,
+          255
+        ],
+        "font": "../../Tools\\Fonts\\NotoSC\\NotoSansSC-variable.ttf",
+        "max_font_size": 115
+      }
+    },
+    {
+      "image_id": "942dc6b30d0dad9eae0be296a621a5ea621324eab910821b26f54adf94e8644e",
+      "box": [
+        640.4655,
+        1359.1273,
+        1794.7927,
+        1604.8873
+      ],
+      "text": "工坊",
+      "csv_row": 2,
+      "sources": [
+        {
+          "path": "sharedassets2.assets__230__ClusterLabSign.png",
+          "file_sha256": "bcfc258bad5d86db09450f50a5244e9acb34b3b5bf3531a42501413866443ebb",
+          "image_id": "942dc6b30d0dad9eae0be296a621a5ea621324eab910821b26f54adf94e8644e",
+          "width": 2048,
+          "height": 2048,
+          "provenance": {
+            "file": "sharedassets2.assets",
+            "id": 230,
+            "type": "Texture2D",
+            "name": "ClusterLabSign",
+            "image": "sharedassets2.assets__230__ClusterLabSign.png",
+            "size": [
+              2048,
+              2048
+            ]
+          }
+        }
+      ],
+      "mask_rgba": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "text_rgba": [
+        91,
+        251,
+        0,
+        255
+      ],
+      "rendering": {
+        "look": "matched",
+        "font": "NotoSansSC-variable.ttf",
+        "erase_mask_sha256": "3f621880c164a023b9e18dc06d2351350425a3c4efb59285dbe7c5d2119d71d3",
+        "background_mode": "stroke_erase",
+        "erased_ink_pixels": 224234,
+        "inpaint": "none",
+        "font_size": 255,
+        "font_weight": 850,
+        "lines": [
+          "工坊"
+        ],
+        "angle": 0.0,
+        "italic": 0,
+        "tracking": 0.06,
+        "polarity": "light",
+        "ink_rgb": [
+          78,
+          255,
+          0
+        ],
+        "background_rgb": [
+          13,
+          40,
+          22
+        ],
+        "text_rgba": [
+          91,
+          251,
+          0,
+          255
+        ],
+        "stroke_width": 0,
+        "stroke_rgba": null,
+        "outline_detected": false,
+        "halo": {
+          "alpha": 0,
+          "radius": 15.3
+        },
+        "blend": "texture",
+        "texture_strength": 0.8,
+        "align": "center",
+        "flip": "none",
+        "arc": null,
+        "warnings": [
+          "ink mask covers 71% of box; if background was erased set ink/ink_tolerance or erase:false"
+        ]
+      },
+      "cleanup_style": {
+        "font_weight": 850,
+        "align": "center",
+        "angle": 0,
+        "harmonize": false,
+        "clear_transparent_bg": false,
+        "erase_outline": false,
+        "halo": {
+          "alpha": 0
+        },
+        "ink": "light",
+        "inpaint": "flat",
+        "erase_padding": 3,
+        "text_rgba": [
+          91,
+          251,
+          0,
+          255
+        ],
+        "erase_mask": "Work\\followup-image\\masks\\2.png",
+        "erase_mask_sha256": "3f621880c164a023b9e18dc06d2351350425a3c4efb59285dbe7c5d2119d71d3",
+        "flat_rgba": [
+          13,
+          40,
+          22,
+          255
+        ]
+      },
+      "drawing_style": {
+        "font_weight": 850,
+        "align": "center",
+        "angle": 0,
+        "harmonize": false,
+        "clear_transparent_bg": false,
+        "erase_outline": false,
+        "halo": {
+          "alpha": 0
+        },
+        "ink": "light",
+        "inpaint": "flat",
+        "erase_padding": 3,
+        "text_rgba": [
+          91,
+          251,
+          0,
+          255
+        ],
+        "erase_mask": "Work\\followup-image\\masks\\2.png",
+        "erase_mask_sha256": "3f621880c164a023b9e18dc06d2351350425a3c4efb59285dbe7c5d2119d71d3",
+        "flat_rgba": [
+          13,
+          40,
+          22,
+          255
+        ],
+        "font": "../../Tools\\Fonts\\NotoSC\\NotoSansSC-variable.ttf"
+      }
+    },
+    {
+      "image_id": "d00feba850b0f9f1991f49e2025c68efbc58f73d1989f68866c9afc9de0f5760",
+      "box": [
+        49.3382,
+        39.5636,
+        206.6618,
+        80.5236
+      ],
+      "text": "危险",
+      "csv_row": 3,
+      "sources": [
+        {
+          "path": "sharedassets2.assets__464__tex_sign_danger.png",
+          "file_sha256": "ee2608f6182b492597467232bdf31918ff1680940a71402a02f0ca495d0a5f74",
+          "image_id": "d00feba850b0f9f1991f49e2025c68efbc58f73d1989f68866c9afc9de0f5760",
+          "width": 256,
+          "height": 256,
+          "provenance": {
+            "file": "sharedassets2.assets",
+            "id": 464,
+            "type": "Texture2D",
+            "name": "tex_sign_danger",
+            "image": "sharedassets2.assets__464__tex_sign_danger.png",
+            "size": [
+              256,
+              256
+            ]
+          }
+        }
+      ],
+      "mask_rgba": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "text_rgba": [
+        250,
+        245,
+        244,
+        255
+      ],
+      "rendering": {
+        "look": "matched",
+        "font": "NotoSansSC-variable.ttf",
+        "erase_mask_sha256": "8f0b9404978107b55c721d4c691738b5bf67f3259f7ca9f7e87c30530eb49aa9",
+        "background_mode": "stroke_erase",
+        "erased_ink_pixels": 5827,
+        "inpaint": "none",
+        "font_size": 43,
+        "font_weight": 850,
+        "lines": [
+          "危险"
+        ],
+        "angle": 0.0,
+        "italic": 0,
+        "tracking": 0.06,
+        "polarity": "light",
+        "ink_rgb": [
+          239,
+          240,
+          239
+        ],
+        "background_rgb": [
+          195,
+          14,
+          24
+        ],
+        "text_rgba": [
+          250,
+          245,
+          244,
+          255
+        ],
+        "stroke_width": 0,
+        "stroke_rgba": null,
+        "outline_detected": false,
+        "halo": {
+          "alpha": 0,
+          "radius": 2.58
+        },
+        "blend": "texture",
+        "texture_strength": 0.8,
+        "align": "center",
+        "flip": "none",
+        "arc": null,
+        "warnings": [
+          "ink mask covers 60% of box; if background was erased set ink/ink_tolerance or erase:false"
+        ]
+      },
+      "cleanup_style": {
+        "font_weight": 850,
+        "align": "center",
+        "angle": 0,
+        "harmonize": false,
+        "clear_transparent_bg": false,
+        "erase_outline": false,
+        "halo": {
+          "alpha": 0
+        },
+        "inpaint": "flat",
+        "erase_padding": 2,
+        "text_rgba": [
+          250,
+          245,
+          244,
+          255
+        ],
+        "ink": "light",
+        "erase_mask": "Work\\followup-image\\masks\\3.png",
+        "erase_mask_sha256": "8f0b9404978107b55c721d4c691738b5bf67f3259f7ca9f7e87c30530eb49aa9",
+        "flat_rgba": [
+          195,
+          13,
+          24,
+          255
+        ]
+      },
+      "drawing_style": {
+        "font_weight": 850,
+        "align": "center",
+        "angle": 0,
+        "harmonize": false,
+        "clear_transparent_bg": false,
+        "erase_outline": false,
+        "halo": {
+          "alpha": 0
+        },
+        "inpaint": "flat",
+        "erase_padding": 2,
+        "text_rgba": [
+          250,
+          245,
+          244,
+          255
+        ],
+        "ink": "light",
+        "erase_mask": "Work\\followup-image\\masks\\3.png",
+        "erase_mask_sha256": "8f0b9404978107b55c721d4c691738b5bf67f3259f7ca9f7e87c30530eb49aa9",
+        "flat_rgba": [
+          195,
+          13,
+          24,
+          255
+        ],
+        "font": "../../Tools\\Fonts\\NotoSC\\NotoSansSC-variable.ttf"
+      }
+    },
+    {
+      "image_id": "d00feba850b0f9f1991f49e2025c68efbc58f73d1989f68866c9afc9de0f5760",
+      "box": [
+        46.5455,
+        127.0691,
+        212.7127,
+        155.9273
+      ],
+      "text": "禁止进入",
+      "csv_row": 4,
+      "sources": [
+        {
+          "path": "sharedassets2.assets__464__tex_sign_danger.png",
+          "file_sha256": "ee2608f6182b492597467232bdf31918ff1680940a71402a02f0ca495d0a5f74",
+          "image_id": "d00feba850b0f9f1991f49e2025c68efbc58f73d1989f68866c9afc9de0f5760",
+          "width": 256,
+          "height": 256,
+          "provenance": {
+            "file": "sharedassets2.assets",
+            "id": 464,
+            "type": "Texture2D",
+            "name": "tex_sign_danger",
+            "image": "sharedassets2.assets__464__tex_sign_danger.png",
+            "size": [
+              256,
+              256
+            ]
+          }
+        }
+      ],
+      "mask_rgba": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "text_rgba": [
+        12,
+        12,
+        13,
+        255
+      ],
+      "rendering": {
+        "look": "matched",
+        "font": "NotoSansSC-variable.ttf",
+        "background_mode": "stroke_erase",
+        "erased_ink_pixels": 2151,
+        "inpaint": "none",
+        "font_size": 30,
+        "font_weight": 850,
+        "lines": [
+          "禁止进入"
+        ],
+        "angle": 0.0,
+        "italic": 0,
+        "tracking": 0.06,
+        "polarity": "dark",
+        "ink_rgb": [
+          0,
+          0,
+          0
+        ],
+        "background_rgb": [
+          239,
+          240,
+          239
+        ],
+        "text_rgba": [
+          12,
+          12,
+          13,
+          255
+        ],
+        "stroke_width": 0,
+        "stroke_rgba": null,
+        "outline_detected": false,
+        "halo": {
+          "alpha": 0,
+          "radius": 1.8
+        },
+        "blend": "texture",
+        "texture_strength": 0.8,
+        "align": "center",
+        "flip": "none",
+        "arc": null,
+        "warnings": []
+      },
+      "cleanup_style": {
+        "font_weight": 850,
+        "align": "center",
+        "angle": 0,
+        "harmonize": false,
+        "clear_transparent_bg": false,
+        "erase_outline": false,
+        "halo": {
+          "alpha": 0
+        },
+        "inpaint": "grain",
+        "erase_padding": 1,
+        "text_rgba": [
+          12,
+          12,
+          13,
+          255
+        ],
+        "ink": "dark"
+      },
+      "drawing_style": {
+        "font_weight": 850,
+        "align": "center",
+        "angle": 0,
+        "harmonize": false,
+        "clear_transparent_bg": false,
+        "erase_outline": false,
+        "halo": {
+          "alpha": 0
+        },
+        "inpaint": "grain",
+        "erase_padding": 1,
+        "text_rgba": [
+          12,
+          12,
+          13,
+          255
+        ],
+        "ink": "dark",
+        "font": "../../Tools\\Fonts\\NotoSC\\NotoSansSC-variable.ttf"
+      }
+    },
+    {
+      "image_id": "d00feba850b0f9f1991f49e2025c68efbc58f73d1989f68866c9afc9de0f5760",
+      "box": [
+        12.5673,
+        164.7709,
+        246.2255,
+        222.4873
+      ],
+      "text": "仅限授权人员",
+      "csv_row": 5,
+      "sources": [
+        {
+          "path": "sharedassets2.assets__464__tex_sign_danger.png",
+          "file_sha256": "ee2608f6182b492597467232bdf31918ff1680940a71402a02f0ca495d0a5f74",
+          "image_id": "d00feba850b0f9f1991f49e2025c68efbc58f73d1989f68866c9afc9de0f5760",
+          "width": 256,
+          "height": 256,
+          "provenance": {
+            "file": "sharedassets2.assets",
+            "id": 464,
+            "type": "Texture2D",
+            "name": "tex_sign_danger",
+            "image": "sharedassets2.assets__464__tex_sign_danger.png",
+            "size": [
+              256,
+              256
+            ]
+          }
+        }
+      ],
+      "mask_rgba": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "text_rgba": [
+        12,
+        12,
+        13,
+        255
+      ],
+      "rendering": {
+        "look": "matched",
+        "font": "NotoSansSC-variable.ttf",
+        "background_mode": "stroke_erase",
+        "erased_ink_pixels": 4758,
+        "inpaint": "none",
+        "font_size": 37,
+        "font_weight": 850,
+        "lines": [
+          "仅限授权人员"
+        ],
+        "angle": 0.0,
+        "italic": 0,
+        "tracking": 0.06,
+        "polarity": "dark",
+        "ink_rgb": [
+          0,
+          0,
+          0
+        ],
+        "background_rgb": [
+          233,
+          232,
+          233
+        ],
+        "text_rgba": [
+          12,
+          12,
+          13,
+          255
+        ],
+        "stroke_width": 0,
+        "stroke_rgba": null,
+        "outline_detected": false,
+        "halo": {
+          "alpha": 0,
+          "radius": 2.22
+        },
+        "blend": "texture",
+        "texture_strength": 0.8,
+        "align": "center",
+        "flip": "none",
+        "arc": null,
+        "warnings": []
+      },
+      "cleanup_style": {
+        "font_weight": 850,
+        "align": "center",
+        "angle": 0,
+        "harmonize": false,
+        "clear_transparent_bg": false,
+        "erase_outline": false,
+        "halo": {
+          "alpha": 0
+        },
+        "inpaint": "grain",
+        "erase_padding": 1,
+        "text_rgba": [
+          12,
+          12,
+          13,
+          255
+        ],
+        "ink": "dark"
+      },
+      "drawing_style": {
+        "font_weight": 850,
+        "align": "center",
+        "angle": 0,
+        "harmonize": false,
+        "clear_transparent_bg": false,
+        "erase_outline": false,
+        "halo": {
+          "alpha": 0
+        },
+        "inpaint": "grain",
+        "erase_padding": 1,
+        "text_rgba": [
+          12,
+          12,
+          13,
+          255
+        ],
+        "ink": "dark",
+        "font": "../../Tools\\Fonts\\NotoSC\\NotoSansSC-variable.ttf"
+      }
+    }
+  ],
+  "inputs": [
+    {
+      "patch": "Work\\followup-cluster-draw-v2",
+      "manifest_sha256": "d33af8c0d88cf24ade8c722b9521402199cf663b5b9c7a42d029ac05ce2496d2",
+      "qa_snapshot": "fe23d5d822e4c7f44d3dfa6db0960f00bbcd9db557718313ce999f1e268d3752",
+      "ids": [
+        "942dc6b30d0dad9eae0be296a621a5ea621324eab910821b26f54adf94e8644e"
+      ]
+    },
+    {
+      "patch": "Work\\followup-danger-draw",
+      "manifest_sha256": "1739c110e7b43e4b71522a132af3610e4380f753bcbbac514c466f645deb8d36",
+      "qa_snapshot": "fdd244a88fd568490496c5314769c8bef04150bf00b02fa4085a139ff680df78",
+      "ids": [
+        "d00feba850b0f9f1991f49e2025c68efbc58f73d1989f68866c9afc9de0f5760"
+      ]
+    }
+  ],
+  "plan_sha256": "57c3acb6cc925f0ca225b6f51dcb28ecbd7749105e4eb1be83217892fcc10aa6",
+  "translation_csv": "TranslateFiles\\followup-signs\\followup_signs_images_text_translated.csv",
+  "translation_csv_sha256": "980381a90fb248969974897fe87268f4aad1aba6c771a07d70b63f5ea7ef73a0",
+  "visual_review": {
+    "status": "static_pass",
+    "scope": "explicit_collected_ids_only"
+  },
+  "game_check": "pending_user_test",
+  "note": "Partial verified payload; remaining project images are not approved by this manifest."
+}

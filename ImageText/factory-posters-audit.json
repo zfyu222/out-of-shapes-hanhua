@@ -1,0 +1,231 @@
+{
+  "schema": 1,
+  "steam_build": 5116474,
+  "regions": 18,
+  "textures": [
+    {
+      "asset": "SayNotoVOLT",
+      "member": "sharedassets4.assets",
+      "path_id": 19,
+      "image_id": "1dc08d7d62dae04e1040b2efe318ec3fe6d3ebb44eb292035019c1295786a68f",
+      "sha256": "1dbdeb47f1f4cd2a11ee7a6bd3619b0b538678d15c071f2cb9f00756602552f7",
+      "regions": 3,
+      "original_scan_status": "text_candidate",
+      "original_scan_excerpt": [
+        "JUST SAY NO",
+        "TO",
+        "RE-VOLTING",
+        "INCREASING ONE'S BRAIN VOLTAGE",
+        "CAN LEAD TO MORE INSTABILITY",
+        "AND WORKPLACE ACCIDENTS"
+      ],
+      "included_in_previous_build": false
+    },
+    {
+      "asset": "SLACKERS",
+      "member": "sharedassets2.assets",
+      "path_id": 287,
+      "image_id": "28e29e50d51cbaf601a763f77e43c2020cf64c36a7c79b2ce9dbf8641cbf6fc1",
+      "sha256": "edd3e145b66e3f638c05450db3b2828d129547f40a9a737196a464c71303c0a7",
+      "regions": 3,
+      "original_scan_status": "text_candidate",
+      "original_scan_excerpt": [
+        "★★★★",
+        "WORK",
+        "★★★★",
+        "HARD",
+        "LAW",
+        "★★★",
+        "★★★",
+        "SLACKERS",
+        "WILL BE",
+        "PROSECUTED",
+        "★★★★",
+        "★★★★"
+      ],
+      "included_in_previous_build": false
+    },
+    {
+      "asset": "Smokestack",
+      "member": "sharedassets4.assets",
+      "path_id": 24,
+      "image_id": "6743d6c6f9f145ad0440cb0a6fa96a4a93e2f600c46cb45d92daa5f153a4f6c6",
+      "sha256": "85799949942802e161f685d18fc99fa593f1bea3cdacba648141b2390b2a9dac",
+      "regions": 3,
+      "original_scan_status": "text_candidate",
+      "original_scan_excerpt": [
+        "SMOKESTACKS",
+        "FOR THE HOI",
+        "THEHOME",
+        "f",
+        "Enjoy the style and chic of an",
+        "industrial smokestack in the",
+        "comfort of your own home.",
+        "Burn as many pollutants as you",
+        "please and let the chemicals",
+        "safely float away to other",
+        "neighborhoods.",
+        "û"
+      ],
+      "included_in_previous_build": false
+    },
+    {
+      "asset": "CLUSTERknow",
+      "member": "sharedassets2.assets",
+      "path_id": 447,
+      "image_id": "cc9036d14295162a4c73db98408d9f079b0c0af40526638a00ad9910c7242ef7",
+      "sha256": "88113a1e457e6d28d188bdef25dd3d8575198494ad342fd307f77af17b8e20a8",
+      "regions": 2,
+      "original_scan_status": "text_candidate",
+      "original_scan_excerpt": [
+        "MIND THE CLUSTERS",
+        "They are valuable company property. You are not."
+      ],
+      "included_in_previous_build": false
+    },
+    {
+      "asset": "Bucketball",
+      "member": "sharedassets4.assets",
+      "path_id": 31,
+      "image_id": "cd6b42b149006e7bf4a98668283e2a7fc9ae3bb6abcdcec4f73ddcd90fe2c8d5",
+      "sha256": "682f6ab71d0943946971a46bfa408dbf0a11b9d4c90ea13f3dd35ff10d169f6e",
+      "regions": 7,
+      "original_scan_status": "text_candidate",
+      "original_scan_excerpt": [
+        "SHAPESPORTS TV PRESENTS",
+        "SATURDAY MARCH 23TH 21:00",
+        "BUCKET-BALL",
+        "É",
+        "00",
+        "VS",
+        "TOASTVILLE BUGS",
+        "SHAPE CITY FEATURES",
+        "BROKEN ANKLES I HESI JIMBOS I FLOPPING",
+        "AT THE TOASTY XP ARENA",
+        "www.3DNPC.com"
+      ],
+      "included_in_previous_build": false
+    }
+  ],
+  "materials_and_scene_references": {
+    "('sharedassets2.assets', 184)": {
+      "name": "OoS_Slackers_Poster",
+      "textures": {
+        "_BumpMap": [
+          "sharedassets1.assets",
+          48
+        ],
+        "_MainTex": [
+          "sharedassets2.assets",
+          287
+        ]
+      },
+      "references": [
+        {
+          "scene": "level2",
+          "renderer": 12990
+        },
+        {
+          "scene": "level20",
+          "renderer": 12936
+        }
+      ]
+    },
+    "('sharedassets2.assets', 188)": {
+      "name": "CLUSTERPOSTER",
+      "textures": {
+        "_BumpMap": [
+          "sharedassets2.assets",
+          323
+        ],
+        "_MainTex": [
+          "sharedassets2.assets",
+          447
+        ]
+      },
+      "references": [
+        {
+          "scene": "level2",
+          "renderer": 13153
+        },
+        {
+          "scene": "level20",
+          "renderer": 13091
+        }
+      ]
+    },
+    "('sharedassets4.assets', 11)": {
+      "name": "Bucketball",
+      "textures": {
+        "_BumpMap": [
+          "sharedassets2.assets",
+          353
+        ],
+        "_MainTex": [
+          "sharedassets4.assets",
+          31
+        ]
+      },
+      "references": [
+        {
+          "scene": "level4",
+          "renderer": 4278
+        }
+      ]
+    },
+    "('sharedassets4.assets', 12)": {
+      "name": "Smokestack",
+      "textures": {
+        "_BumpMap": [
+          "sharedassets1.assets",
+          48
+        ],
+        "_MainTex": [
+          "sharedassets4.assets",
+          24
+        ]
+      },
+      "references": [
+        {
+          "scene": "level4",
+          "renderer": 4472
+        }
+      ]
+    },
+    "('sharedassets4.assets', 16)": {
+      "name": "SayNotoVOLT",
+      "textures": {
+        "_BumpMap": [
+          "sharedassets2.assets",
+          323
+        ],
+        "_MainTex": [
+          "sharedassets4.assets",
+          19
+        ]
+      },
+      "references": [
+        {
+          "scene": "level4",
+          "renderer": 4742
+        }
+      ]
+    }
+  },
+  "bundle_members": 2074,
+  "updated_bundle_members": [
+    "sharedassets2.assets",
+    "sharedassets4.assets"
+  ],
+  "installed": {
+    "data.unity3d": {
+      "original": "e54a4031b8a36b62ac346013da3a4bec28c674df7bb63142b9d0a1cf38fe8f2e",
+      "updated": "e2ed80de636935577bc27f6a9e6651eb5e4fd892c7029f63436bf336d0fb50db"
+    },
+    "Resources/unity default resources": {
+      "original": "f348b2b674240eacc68ea6e188f9f561b5aeae2ac716b76cafa48e3c29e1ea99",
+      "updated": "18417d14eef43ad188b114819ffc737458ac620903fc19c129dc64f0f3cbd3e5"
+    }
+  },
+  "in_game_test": "not_run"
+}

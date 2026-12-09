@@ -1,17 +1,17 @@
 """Replay the player-facing installer against an isolated, verified Steam copy."""
 
 import argparse
-import json
 from pathlib import Path
 import shutil
 import subprocess
+from zipfile import ZipFile
 
 from build_patch import read_json, sha
 from inspect_assets import PROJECT, dump_json
 from release_patch import GAME_EXE
 
 
-def verify_release(stage, trial, output):
+def verify_release(stage, trial, output, previous_zip=None):
     manifest = read_json(stage / "PATCH_MANIFEST.json")
     config = read_json(stage / "汉化工具/config.json")
     receipt = read_json(trial / "installed.json")
@@ -61,33 +61,44 @@ def verify_release(stage, trial, output):
     recorded.append("idempotent_install")
 
     state_dir = game / ".zfy-localization"
-    state_path = state_dir / "state.json"
-    state = read_json(state_path)
-    simulated_old = state["records"][-1]
-    old_target = game / simulated_old["path"]
-    with old_target.open("ab") as file:
-        file.write(b"simulated previous package")
-    simulated_old["installed"] = sha(old_target)
-    dump_json(state_path, state)
-    run("install")
-    verify("sha256")
-    recorded.append("simulated_old_package_upgrade")
-
     run("uninstall")
     verify("source_sha256")
     recorded.append("uninstall_restores_originals")
+
+    previous = None
+    if previous_zip:
+        with ZipFile(previous_zip) as bundle:
+            bundle.extractall(game)
+        previous = read_json(game / "PATCH_MANIFEST.json")
+        if previous["version"] == manifest["version"] or previous["game_version"] != manifest["game_version"]:
+            raise ValueError("Expected an earlier package for the same game build")
+        run("install")
+        for row in previous["files"]:
+            if sha(game / row["path"]) != row["sha256"]:
+                raise ValueError(f"Previous package did not install: {row['path']}")
+        shutil.copytree(stage, game, dirs_exist_ok=True)
+        run("install")
+        verify("sha256")
+        recorded.append("previous_package_upgrade")
+        run("uninstall")
+        verify("source_sha256")
+        recorded.append("uninstall_after_upgrade_restores_originals")
     for row in rows:
         if sha(state_dir / "original" / row["path"]) != row["source_sha256"]:
             raise ValueError("Installer changed a protected backup")
     if sha(game / GAME_EXE) != config["exe_sha256"]:
         raise ValueError("Installer changed the original game executable")
-    dump_json(output / "replay.json", dict(status="passed", checks=recorded,
-        manifest_sha256=sha(stage / "PATCH_MANIFEST.json"), files=rows))
+    report = dict(status="passed", checks=recorded,
+        manifest_sha256=sha(stage / "PATCH_MANIFEST.json"), files=rows)
+    if previous:
+        report["previous_package"] = {"version": previous["version"], "sha256": sha(previous_zip)}
+    dump_json(output / "replay.json", report)
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     for argument in ("stage", "trial", "output"):
         parser.add_argument(argument, type=Path)
+    parser.add_argument("--previous-zip", type=Path)
     args = parser.parse_args()
-    verify_release(args.stage, args.trial, args.output)
+    verify_release(args.stage, args.trial, args.output, args.previous_zip)

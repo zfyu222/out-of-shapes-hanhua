@@ -1,0 +1,22 @@
+{
+  "422f810d4dd02e125cd56d7536d8fb787d33c8ad0e9925aea12a7601c3b71834": {
+    "ink": "dark",
+    "inpaint": "grain",
+    "angle": 90,
+    "font_weight": 850,
+    "halo": {
+      "alpha": 0
+    },
+    "erase_padding": 2
+  },
+  "a031d0716b4b8c10a46755493968215ddbdd949f544fa628c7b6434ad490d349": {
+    "ink": "dark",
+    "inpaint": "grain",
+    "angle": 90,
+    "font_weight": 850,
+    "halo": {
+      "alpha": 0
+    },
+    "erase_padding": 2
+  }
+}

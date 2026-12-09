@@ -1,0 +1,9 @@
+{
+  "workflow": "custom",
+  "source_language": "English",
+  "style": "工厂标牌，译文自然醒目，符合牌面的短文案。Cluster Lab 是游戏中的专名，沿用已冻结的「Cluster实验室」。合用图案有骷髅的 OR ELSE 保留含而不露的威胁。工业危险牌宜简短，DANGER 译危险，KEEP OUT 译禁止进入，AUTHORIZED PERSONNEL ONLY 译仅限授权人员。",
+  "backend": "api",
+  "escalation_backend": "api",
+  "game_background": "《失形》是以机器人经营的工厂为背景的讽刺 RPG。这些短语分别来自实验室方向牌、工厂宣传牌和设施警告牌。",
+  "target_language": "Simplified Chinese"
+}

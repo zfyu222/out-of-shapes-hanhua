@@ -24,7 +24,7 @@ def stage_copy(source, destination, checksum, cleanup):
     return temporary
 
 
-def install(build):
+def install(build, previous_build=None):
     process = subprocess.run(
         ["powershell.exe", "-NoProfile", "-Command",
          "if (Get-Process -Name 'Out of Shapes' -ErrorAction SilentlyContinue) { exit 3 }"],
@@ -40,6 +40,7 @@ def install(build):
     if set(files) != {"data.unity3d", BUILTIN}:
         raise ValueError("Unexpected payload targets")
     backup = PROJECT / "Work" / "original-5116474"
+    previous = read_json(previous_build / "build.json")["files"] if previous_build else {}
     changed = []
     with ExitStack() as cleanup:
         updates = []
@@ -54,16 +55,22 @@ def install(build):
                 if not original.is_file() or sha(original) != checksums["original"]:
                     raise ValueError(f"Missing original backup: {original}")
                 continue
-            if current != checksums["original"]:
-                raise ValueError(f"Installed file differs from the supported Steam build: {dest}")
             original.parent.mkdir(parents=True, exist_ok=True)
-            if not original.exists():
+            if current == checksums["original"] and not original.exists():
                 staged_backup = stage_copy(dest, original, current, cleanup)
                 os.replace(staged_backup, original)
-            if sha(original) != current:
+            if not original.is_file() or sha(original) != checksums["original"]:
                 raise ValueError(f"Unexpected original backup: {original}")
+            rollback = original
+            if current != checksums["original"]:
+                known = previous.get(relative, {})
+                if known != {"original": checksums["original"], "updated": current}:
+                    raise ValueError(f"Installed file differs from supported versions: {dest}")
+                rollback = previous_build / "payload" / relative
+                if sha(rollback) != current:
+                    raise ValueError(f"Previous build cannot be used for rollback: {rollback}")
             pending = stage_copy(source, dest, checksums["updated"], cleanup)
-            updates.append((pending, dest, original, current))
+            updates.append((pending, dest, rollback, current))
         try:
             for pending, dest, original, current in updates:
                 if sha(dest) != current:
@@ -84,5 +91,6 @@ def install(build):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("build", type=Path)
+    parser.add_argument("--from-build", type=Path)
     args = parser.parse_args()
-    install(args.build.resolve(strict=True))
+    install(args.build.resolve(strict=True), args.from_build)

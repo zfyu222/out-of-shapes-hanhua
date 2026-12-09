@@ -1,0 +1,511 @@
+{
+  "schema": 1,
+  "stage": "final",
+  "mode": "texture",
+  "look": "matched",
+  "status": "ready_for_engine_adapter",
+  "installed": false,
+  "files": [
+    {
+      "image_id": "422f810d4dd02e125cd56d7536d8fb787d33c8ad0e9925aea12a7601c3b71834",
+      "path": "images/422f810d4dd02e125cd56d7536d8fb787d33c8ad0e9925aea12a7601c3b71834.png",
+      "sha256": "9053e482202ac41374c8880430cc21f09cadf3c7b4894e9d760fbd94c072f0d6",
+      "visual_evidence": {
+        "snapshot_hash": "4e8aa0d8ae1b210c7fe3a70779b71ab63a4326ba954436cd8ce35fc76c13a594",
+        "qa": "Work\\wetfloor-final-qa",
+        "decision": {
+          "reason": "In the upright preview, 注意 and 小心地滑 are sharp, centered, and upright. There is no visible English, overlap or cropping, and the slipping figure and yellow weathered texture match the original.",
+          "issues": [],
+          "decision": "pass"
+        }
+      }
+    },
+    {
+      "image_id": "a031d0716b4b8c10a46755493968215ddbdd949f544fa628c7b6434ad490d349",
+      "path": "images/a031d0716b4b8c10a46755493968215ddbdd949f544fa628c7b6434ad490d349.png",
+      "sha256": "2a50a662fa6c4046cbdaf7203d8970cf570d68d5a4c728fdf4ffed0f447b97c1",
+      "visual_evidence": {
+        "snapshot_hash": "4e8aa0d8ae1b210c7fe3a70779b71ab63a4326ba954436cd8ce35fc76c13a594",
+        "qa": "Work\\wetfloor-final-qa",
+        "decision": {
+          "reason": "In the upright preview, 注意 and 小心地滑 are sharp, centered, and upright. There is no visible English, overlap or cropping, and the slipping figure and yellow weathered texture match the original.",
+          "issues": [],
+          "decision": "pass"
+        }
+      }
+    }
+  ],
+  "entries": [
+    {
+      "image_id": "422f810d4dd02e125cd56d7536d8fb787d33c8ad0e9925aea12a7601c3b71834",
+      "box": [
+        346.0002,
+        2618.0002,
+        485.0,
+        3210.0
+      ],
+      "text": "小心地滑",
+      "csv_row": 1,
+      "sources": [
+        {
+          "path": "sharedassets1.assets__87__LOD_0_Set_A_Albedo.png",
+          "file_sha256": "6be8032d5bec4643fcbcf1d0ac49d3395e7eb0d0eebb243c636e0e776a8cc087",
+          "image_id": "422f810d4dd02e125cd56d7536d8fb787d33c8ad0e9925aea12a7601c3b71834",
+          "width": 4096,
+          "height": 4096,
+          "provenance": {
+            "file": "sharedassets1.assets",
+            "id": 87,
+            "type": "Texture2D",
+            "name": "LOD_0_Set_A_Albedo",
+            "image": "sharedassets1.assets__87__LOD_0_Set_A_Albedo.png",
+            "size": [
+              4096,
+              4096
+            ]
+          }
+        }
+      ],
+      "mask_rgba": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "text_rgba": [
+        0,
+        0,
+        0,
+        255
+      ],
+      "rendering": {
+        "look": "matched",
+        "font": "NotoSansSC-variable.ttf",
+        "background_mode": "stroke_erase",
+        "erased_ink_pixels": 51305,
+        "inpaint": "none",
+        "font_size": 132,
+        "font_weight": 850,
+        "lines": [
+          "小心地滑"
+        ],
+        "angle": 90.0,
+        "italic": 0,
+        "tracking": 0.06,
+        "polarity": "dark",
+        "ink_rgb": [
+          0,
+          0,
+          0
+        ],
+        "background_rgb": [
+          208,
+          190,
+          74
+        ],
+        "text_rgba": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "stroke_width": 1,
+        "stroke_rgba": [
+          90,
+          84,
+          27,
+          255
+        ],
+        "outline_detected": true,
+        "halo": {
+          "alpha": 0,
+          "radius": 7.92
+        },
+        "blend": "texture",
+        "texture_strength": 0.8,
+        "align": "original",
+        "flip": "none",
+        "arc": null,
+        "warnings": []
+      },
+      "cleanup_style": {
+        "ink": "dark",
+        "inpaint": "grain",
+        "angle": 90,
+        "font_weight": 850,
+        "halo": {
+          "alpha": 0
+        },
+        "erase_padding": 2
+      },
+      "drawing_style": {
+        "ink": "dark",
+        "inpaint": "grain",
+        "angle": 90,
+        "font_weight": 850,
+        "halo": {
+          "alpha": 0
+        },
+        "erase_padding": 2,
+        "font": "../../Tools\\Fonts\\NotoSC\\NotoSansSC-variable.ttf"
+      }
+    },
+    {
+      "image_id": "422f810d4dd02e125cd56d7536d8fb787d33c8ad0e9925aea12a7601c3b71834",
+      "box": [
+        1338.0002,
+        2648.0001,
+        1489.9999,
+        3160.0001
+      ],
+      "text": "注意",
+      "csv_row": 2,
+      "sources": [
+        {
+          "path": "sharedassets1.assets__87__LOD_0_Set_A_Albedo.png",
+          "file_sha256": "6be8032d5bec4643fcbcf1d0ac49d3395e7eb0d0eebb243c636e0e776a8cc087",
+          "image_id": "422f810d4dd02e125cd56d7536d8fb787d33c8ad0e9925aea12a7601c3b71834",
+          "width": 4096,
+          "height": 4096,
+          "provenance": {
+            "file": "sharedassets1.assets",
+            "id": 87,
+            "type": "Texture2D",
+            "name": "LOD_0_Set_A_Albedo",
+            "image": "sharedassets1.assets__87__LOD_0_Set_A_Albedo.png",
+            "size": [
+              4096,
+              4096
+            ]
+          }
+        }
+      ],
+      "mask_rgba": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "text_rgba": [
+        0,
+        0,
+        0,
+        255
+      ],
+      "rendering": {
+        "look": "matched",
+        "font": "NotoSansSC-variable.ttf",
+        "background_mode": "stroke_erase",
+        "erased_ink_pixels": 52775,
+        "inpaint": "none",
+        "font_size": 151,
+        "font_weight": 850,
+        "lines": [
+          "注意"
+        ],
+        "angle": 90.0,
+        "italic": 0,
+        "tracking": 0.06,
+        "polarity": "dark",
+        "ink_rgb": [
+          0,
+          0,
+          0
+        ],
+        "background_rgb": [
+          208,
+          190,
+          71
+        ],
+        "text_rgba": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "stroke_width": 1,
+        "stroke_rgba": [
+          90,
+          83,
+          24,
+          255
+        ],
+        "outline_detected": true,
+        "halo": {
+          "alpha": 0,
+          "radius": 9.06
+        },
+        "blend": "texture",
+        "texture_strength": 0.8,
+        "align": "original",
+        "flip": "none",
+        "arc": null,
+        "warnings": []
+      },
+      "cleanup_style": {
+        "ink": "dark",
+        "inpaint": "grain",
+        "angle": 90,
+        "font_weight": 850,
+        "halo": {
+          "alpha": 0
+        },
+        "erase_padding": 2
+      },
+      "drawing_style": {
+        "ink": "dark",
+        "inpaint": "grain",
+        "angle": 90,
+        "font_weight": 850,
+        "halo": {
+          "alpha": 0
+        },
+        "erase_padding": 2,
+        "font": "../../Tools\\Fonts\\NotoSC\\NotoSansSC-variable.ttf"
+      }
+    },
+    {
+      "image_id": "a031d0716b4b8c10a46755493968215ddbdd949f544fa628c7b6434ad490d349",
+      "box": [
+        188.0001,
+        216.0001,
+        259.9999,
+        543.0
+      ],
+      "text": "小心地滑",
+      "csv_row": 1,
+      "sources": [
+        {
+          "path": "sharedassets1.assets__88__LOD_1_Set_A_Albedo.png",
+          "file_sha256": "d712daa765a3fda981283c31c3eb6baf24dd4e7f619e068bdde65fd0f7d481dc",
+          "image_id": "a031d0716b4b8c10a46755493968215ddbdd949f544fa628c7b6434ad490d349",
+          "width": 2048,
+          "height": 2048,
+          "provenance": {
+            "file": "sharedassets1.assets",
+            "id": 88,
+            "type": "Texture2D",
+            "name": "LOD_1_Set_A_Albedo",
+            "image": "sharedassets1.assets__88__LOD_1_Set_A_Albedo.png",
+            "size": [
+              2048,
+              2048
+            ]
+          }
+        }
+      ],
+      "mask_rgba": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "text_rgba": [
+        0,
+        0,
+        0,
+        255
+      ],
+      "rendering": {
+        "look": "matched",
+        "font": "NotoSansSC-variable.ttf",
+        "background_mode": "stroke_erase",
+        "erased_ink_pixels": 16591,
+        "inpaint": "none",
+        "font_size": 71,
+        "font_weight": 850,
+        "lines": [
+          "小心地滑"
+        ],
+        "angle": 90.0,
+        "italic": 0,
+        "tracking": 0.06,
+        "polarity": "dark",
+        "ink_rgb": [
+          0,
+          0,
+          0
+        ],
+        "background_rgb": [
+          208,
+          190,
+          74
+        ],
+        "text_rgba": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "stroke_width": 1,
+        "stroke_rgba": [
+          74,
+          69,
+          24,
+          255
+        ],
+        "outline_detected": true,
+        "halo": {
+          "alpha": 0,
+          "radius": 4.26
+        },
+        "blend": "texture",
+        "texture_strength": 0.8,
+        "align": "original",
+        "flip": "none",
+        "arc": null,
+        "warnings": []
+      },
+      "cleanup_style": {
+        "ink": "dark",
+        "inpaint": "grain",
+        "angle": 90,
+        "font_weight": 850,
+        "halo": {
+          "alpha": 0
+        },
+        "erase_padding": 2
+      },
+      "drawing_style": {
+        "ink": "dark",
+        "inpaint": "grain",
+        "angle": 90,
+        "font_weight": 850,
+        "halo": {
+          "alpha": 0
+        },
+        "erase_padding": 2,
+        "font": "../../Tools\\Fonts\\NotoSC\\NotoSansSC-variable.ttf"
+      }
+    },
+    {
+      "image_id": "a031d0716b4b8c10a46755493968215ddbdd949f544fa628c7b6434ad490d349",
+      "box": [
+        704.0,
+        234.0,
+        787.9999,
+        518.0
+      ],
+      "text": "注意",
+      "csv_row": 2,
+      "sources": [
+        {
+          "path": "sharedassets1.assets__88__LOD_1_Set_A_Albedo.png",
+          "file_sha256": "d712daa765a3fda981283c31c3eb6baf24dd4e7f619e068bdde65fd0f7d481dc",
+          "image_id": "a031d0716b4b8c10a46755493968215ddbdd949f544fa628c7b6434ad490d349",
+          "width": 2048,
+          "height": 2048,
+          "provenance": {
+            "file": "sharedassets1.assets",
+            "id": 88,
+            "type": "Texture2D",
+            "name": "LOD_1_Set_A_Albedo",
+            "image": "sharedassets1.assets__88__LOD_1_Set_A_Albedo.png",
+            "size": [
+              2048,
+              2048
+            ]
+          }
+        }
+      ],
+      "mask_rgba": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "text_rgba": [
+        0,
+        0,
+        0,
+        255
+      ],
+      "rendering": {
+        "look": "matched",
+        "font": "NotoSansSC-variable.ttf",
+        "background_mode": "stroke_erase",
+        "erased_ink_pixels": 15362,
+        "inpaint": "none",
+        "font_size": 79,
+        "font_weight": 850,
+        "lines": [
+          "注意"
+        ],
+        "angle": 90.0,
+        "italic": 0,
+        "tracking": 0.06,
+        "polarity": "dark",
+        "ink_rgb": [
+          0,
+          0,
+          0
+        ],
+        "background_rgb": [
+          211,
+          192,
+          74
+        ],
+        "text_rgba": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "stroke_width": 0,
+        "stroke_rgba": null,
+        "outline_detected": false,
+        "halo": {
+          "alpha": 0,
+          "radius": 4.74
+        },
+        "blend": "texture",
+        "texture_strength": 0.8,
+        "align": "original",
+        "flip": "none",
+        "arc": null,
+        "warnings": []
+      },
+      "cleanup_style": {
+        "ink": "dark",
+        "inpaint": "grain",
+        "angle": 90,
+        "font_weight": 850,
+        "halo": {
+          "alpha": 0
+        },
+        "erase_padding": 2
+      },
+      "drawing_style": {
+        "ink": "dark",
+        "inpaint": "grain",
+        "angle": 90,
+        "font_weight": 850,
+        "halo": {
+          "alpha": 0
+        },
+        "erase_padding": 2,
+        "font": "../../Tools\\Fonts\\NotoSC\\NotoSansSC-variable.ttf"
+      }
+    }
+  ],
+  "inputs": [
+    {
+      "patch": "Work\\wetfloor-draw",
+      "manifest_sha256": "a95d320cc53cd900aae653a83a35a99784447c9541be6bd51674b8ed71f381bf",
+      "qa_snapshot": "4e8aa0d8ae1b210c7fe3a70779b71ab63a4326ba954436cd8ce35fc76c13a594",
+      "ids": [
+        "422f810d4dd02e125cd56d7536d8fb787d33c8ad0e9925aea12a7601c3b71834",
+        "a031d0716b4b8c10a46755493968215ddbdd949f544fa628c7b6434ad490d349"
+      ]
+    }
+  ],
+  "plan_sha256": "dba3bcd430dd72f7c58fcd20c9964a59675a551279523b2b273a55c59c7c6703",
+  "translation_csv": "TranslateFiles\\wetfloor\\wetfloor_images_text_translated.csv",
+  "translation_csv_sha256": "2c6df0b3c8cc9da0ade55a8234ee4843ac590ef404d56585020e1cc31354dbf6",
+  "visual_review": {
+    "status": "static_pass",
+    "scope": "explicit_collected_ids_only"
+  },
+  "game_check": "pending_user_test",
+  "note": "Partial verified payload; remaining project images are not approved by this manifest."
+}

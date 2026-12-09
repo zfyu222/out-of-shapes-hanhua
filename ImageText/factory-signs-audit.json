@@ -1,0 +1,209 @@
+{
+  "schema": 1,
+  "steam_build": 5116474,
+  "regions": 15,
+  "textures": [
+    {
+      "asset": "BacktoWORK",
+      "member": "sharedassets2.assets",
+      "path_id": 246,
+      "image_id": "6154de4542ca5505fea577b3c8cde1c4d73c1d02a9b74498a9f2df7b48332922",
+      "sha256": "6cd58fe9184a23a17b0ea1bb372004836ec9d6ab71fc16e06b6f05498d90a869",
+      "regions": 4,
+      "original_scan_status": "text_candidate",
+      "original_scan_excerpt": [
+        "IF YOU'RE",
+        "READINGTHIS",
+        "YOU AREN'T",
+        "WORKING",
+        "CAUTION",
+        "GETBACK",
+        "TO",
+        "WORK"
+      ],
+      "included_in_previous_build": false
+    },
+    {
+      "asset": "Customer",
+      "member": "sharedassets2.assets",
+      "path_id": 480,
+      "image_id": "73b30d2b69096c2a3371a33476e3aec252108747653205870e2304d2383fab16",
+      "sha256": "52c3ff3ab9b219087fe9d476e990e9805573811a823f3358795a67829009aa71",
+      "regions": 3,
+      "original_scan_status": "text_candidate",
+      "original_scan_excerpt": [
+        "REMEMBER!",
+        "THIS IS YOUR CUSTOMER.",
+        "DROP PRODUCTION AND",
+        "YOU DON'T ANSWER TO US.",
+        "YOU ANSWER TO HIM."
+      ],
+      "included_in_previous_build": false
+    },
+    {
+      "asset": "LabIcon",
+      "member": "sharedassets2.assets",
+      "path_id": 493,
+      "image_id": "d6d8cf9e1e68e0ed34ff16cc228d65b5d29334cdcddfca5940d37a47296c28dd",
+      "sha256": "76366163105fa77ec1762bf3ad0b9aa27282d86a698d526e9f44dc9607ba48bb",
+      "regions": 2,
+      "original_scan_status": "text_candidate",
+      "original_scan_excerpt": [
+        "FACTOR",
+        "DRY ARCI",
+        "CHIVES",
+        "FACTORY ARCHIVES",
+        "I",
+        "爱",
+        "CLUS",
+        "CLUSTER",
+        "LAI",
+        "AB",
+        "c"
+      ],
+      "included_in_previous_build": false
+    },
+    {
+      "asset": "AngryCustomer02",
+      "member": "sharedassets4.assets",
+      "path_id": 30,
+      "image_id": "f99de8dec7a44c8e4be11a36456f331630c33c51612cb351bf75d1cff7049517",
+      "sha256": "96a3c61388a7352f14e67fb7f94a68a757f9ae11af9a4836d77817224cba0ac4",
+      "regions": 6,
+      "original_scan_status": "text_candidate",
+      "original_scan_excerpt": [
+        "PRODUCE NO",
+        "1M",
+        "T",
+        "INTERNET",
+        "SUPERFAN",
+        "WIKI",
+        "K",
+        "SOCIAL MEDIA",
+        "CURATOR",
+        "INFLUENCER",
+        "CUnATUT",
+        "OR"
+      ],
+      "included_in_previous_build": false
+    }
+  ],
+  "scene_references": {
+    "sharedassets2.assets#166": [
+      {
+        "scene": "level2",
+        "renderer": 13979,
+        "game_object": "PanelRectangle"
+      },
+      {
+        "scene": "level20",
+        "renderer": 13912,
+        "game_object": "PanelRectangle"
+      }
+    ],
+    "sharedassets2.assets#187": [
+      {
+        "scene": "level2",
+        "renderer": 13137,
+        "game_object": "PlaneGTK (1)"
+      },
+      {
+        "scene": "level20",
+        "renderer": 13075,
+        "game_object": "PlaneGTK (1)"
+      }
+    ],
+    "sharedassets2.assets#189": [
+      {
+        "scene": "level2",
+        "renderer": 12889,
+        "game_object": "Plane"
+      },
+      {
+        "scene": "level20",
+        "renderer": 12836,
+        "game_object": "Plane"
+      }
+    ],
+    "sharedassets4.assets#15": [
+      {
+        "scene": "level4",
+        "renderer": 4313,
+        "game_object": "NukePoster"
+      }
+    ]
+  },
+  "materials": {
+    "sharedassets2.assets#166": {
+      "name": "LibrarySign",
+      "textures": {
+        "_DIF": [
+          "sharedassets2.assets",
+          493,
+          "LabIcon"
+        ]
+      }
+    },
+    "sharedassets2.assets#187": {
+      "name": "BacktoWORK",
+      "textures": {
+        "_BumpMap": [
+          "sharedassets2.assets",
+          353,
+          "Poster_Normal_02"
+        ],
+        "_MainTex": [
+          "sharedassets2.assets",
+          246,
+          "BacktoWORK"
+        ]
+      }
+    },
+    "sharedassets2.assets#189": {
+      "name": "Customer",
+      "textures": {
+        "_BumpMap": [
+          "sharedassets2.assets",
+          323,
+          "Poster_Normal_04"
+        ],
+        "_MainTex": [
+          "sharedassets2.assets",
+          480,
+          "Customer"
+        ]
+      }
+    },
+    "sharedassets4.assets#15": {
+      "name": "Customer 2",
+      "textures": {
+        "_BumpMap": [
+          "sharedassets2.assets",
+          323,
+          "Poster_Normal_04"
+        ],
+        "_MainTex": [
+          "sharedassets4.assets",
+          30,
+          "AngryCustomer02"
+        ]
+      }
+    }
+  },
+  "bundle_members": 2074,
+  "updated_bundle_members": [
+    "sharedassets2.assets",
+    "sharedassets4.assets"
+  ],
+  "installed": {
+    "data.unity3d": {
+      "original": "e54a4031b8a36b62ac346013da3a4bec28c674df7bb63142b9d0a1cf38fe8f2e",
+      "updated": "bfcec4abd23bdd9b3cdba7ac745005e5362155a2083eca69c921f360ac4e7523"
+    },
+    "Resources/unity default resources": {
+      "original": "f348b2b674240eacc68ea6e188f9f561b5aeae2ac716b76cafa48e3c29e1ea99",
+      "updated": "18417d14eef43ad188b114819ffc737458ac620903fc19c129dc64f0f3cbd3e5"
+    }
+  },
+  "in_game_test": "not_run"
+}

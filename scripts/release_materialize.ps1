@@ -21,7 +21,8 @@
             try {
                 $env:XDELTA = $null
                 if ($file.codec -eq 'unityfs-stream') {
-                    foreach ($name in @('ReleaseBundleCodec.cs', 'bundle-prefix.bin', 'lz4-local.dll')) {
+                    foreach ($entry in $config.codec_sha256.PSObject.Properties) {
+                        $name = $entry.Name
                         if ((Digest (Within $PSScriptRoot $name)) -ne $config.codec_sha256.$name) {
                             throw 'UnityFS 重建工具不完整，请重新解压。'
                         }
@@ -29,13 +30,17 @@
                     Add-Type -Path (Within $PSScriptRoot 'ReleaseBundleCodec.cs')
                     $native = Within $PSScriptRoot 'lz4-local.dll'
                     $prefix = Within $PSScriptRoot 'bundle-prefix.bin'
+                    $tail = $null
+                    if ($config.codec_sha256.PSObject.Properties['bundle-tail.bin']) {
+                        $tail = Within $PSScriptRoot 'bundle-tail.bin'
+                    }
                     $originalRaw = Within $deltaStage 'original.raw'
                     $updatedRaw = Within $deltaStage 'updated.raw'
                     [ReleaseBundleCodec]::Extract($source, $originalRaw, $native)
                     & $decoder -d -D -R -s $originalRaw $delta $updatedRaw
                     if ($LASTEXITCODE -ne 0) { throw 'UnityFS 差分重建失败。' }
                     [IO.File]::Delete($originalRaw)
-                    [ReleaseBundleCodec]::Assemble($prefix, $updatedRaw, $result, $native)
+                    [ReleaseBundleCodec]::Assemble($prefix, $updatedRaw, $result, $native, $tail)
                     [IO.File]::Delete($updatedRaw)
                 } elseif ($file.codec -eq 'file') {
                     & $decoder -d -D -R -s $source $delta $result

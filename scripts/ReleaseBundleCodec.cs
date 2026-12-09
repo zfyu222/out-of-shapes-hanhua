@@ -91,7 +91,43 @@ public static class ReleaseBundleCodec {
         }
     }
 
-    public static void Assemble(string prefix, string raw, string archive, string libraryPath) {
+    static int ReadLength(byte[] block, ref int index, int length) {
+        if (length == 15) {
+            int extra;
+            do {
+                if (index >= block.Length) throw new InvalidDataException("Incomplete LZ4 recipe");
+                extra = block[index++];
+                length = checked(length + extra);
+            } while (extra == 255);
+        }
+        return length;
+    }
+
+    static byte[] RestoreTail(string recipePath, byte[] plain, int packedSize) {
+        byte[] block = File.ReadAllBytes(recipePath);
+        if (block.Length != packedSize) throw new InvalidDataException("Incorrect LZ4 recipe size");
+        int index = 0, offset = 0;
+        while (index < block.Length) {
+            int token = block[index++];
+            int literals = ReadLength(block, ref index, token >> 4);
+            if (literals > block.Length - index || literals > plain.Length - offset)
+                throw new InvalidDataException("Invalid LZ4 recipe literals");
+            Buffer.BlockCopy(plain, offset, block, index, literals);
+            index += literals;
+            offset += literals;
+            if (index == block.Length) break;
+            if (block.Length - index < 2) throw new InvalidDataException("Invalid LZ4 recipe offset");
+            int distance = block[index] | (block[index + 1] << 8);
+            index += 2;
+            if (distance == 0 || distance > offset) throw new InvalidDataException("Invalid LZ4 recipe match");
+            offset = checked(offset + ReadLength(block, ref index, token & 15) + 4);
+            if (offset > plain.Length) throw new InvalidDataException("Invalid LZ4 recipe length");
+        }
+        if (offset != plain.Length) throw new InvalidDataException("Incomplete LZ4 recipe output");
+        return block;
+    }
+
+    public static void Assemble(string prefix, string raw, string archive, string libraryPath, string tailRecipe) {
         OpenNative(libraryPath);
         byte[] header = File.ReadAllBytes(prefix);
         using (var table = new BinaryReader(new MemoryStream(header, false)))
@@ -100,12 +136,18 @@ public static class ReleaseBundleCodec {
             Block[] rows = ReadTable(table);
             if (table.BaseStream.ReadByte() != -1) throw new InvalidDataException("Invalid release prefix");
             output.Write(header, 0, header.Length);
-            foreach (var row in rows) {
+            for (int i = 0; i < rows.Length; i++) {
+                Block row = rows[i];
                 byte[] plain = Read(input, row.Plain);
                 if (row.Codec == 0) {
                     output.Write(plain, 0, plain.Length);
                 } else {
                     if (row.Codec != 2) throw new InvalidDataException("Unsupported release block codec");
+                    if (i == rows.Length - 1 && !String.IsNullOrEmpty(tailRecipe)) {
+                        byte[] tail = RestoreTail(tailRecipe, plain, row.Packed);
+                        output.Write(tail, 0, tail.Length);
+                        continue;
+                    }
                     var compressed = new byte[plain.Length + plain.Length / 255 + 16];
                     int size = LZ4_compress_fast(plain, compressed, plain.Length, compressed.Length, 1);
                     if (size != row.Packed) throw new InvalidDataException("LZ4 block differs from release");
